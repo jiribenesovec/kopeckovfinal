@@ -88,7 +88,8 @@
         "redeni": "volitelne",
         "duvod_neredeni": null,
         "redidla": [
-          "FR 1/1"
+          "FR 1/1",
+          "G5%"
         ],
         "redidlo_vyhradne": false,
         "varovani_redidlo": null,
@@ -408,7 +409,8 @@
         "redeni": "volitelne",
         "duvod_neredeni": null,
         "redidla": [
-          "FR 1/1"
+          "FR 1/1",
+          "G5%"
         ],
         "redidlo_vyhradne": false,
         "varovani_redidlo": null,
@@ -569,7 +571,8 @@
         "redeni": "redit",
         "duvod_neredeni": null,
         "redidla": [
-          "FR 1/1"
+          "FR 1/1",
+          "G5%"
         ],
         "redidlo_vyhradne": false,
         "varovani_redidlo": null,
@@ -707,7 +710,8 @@
         "redeni": "redit",
         "duvod_neredeni": null,
         "redidla": [
-          "FR 1/1"
+          "FR 1/1",
+          "G5%"
         ],
         "redidlo_vyhradne": false,
         "varovani_redidlo": null,
@@ -777,7 +781,8 @@
         "redeni": "volitelne",
         "duvod_neredeni": null,
         "redidla": [
-          "FR 1/1"
+          "FR 1/1",
+          "G5%"
         ],
         "redidlo_vyhradne": false,
         "varovani_redidlo": null,
@@ -847,7 +852,8 @@
         "redeni": "redit",
         "duvod_neredeni": null,
         "redidla": [
-          "FR 1/1"
+          "FR 1/1",
+          "G5%"
         ],
         "redidlo_vyhradne": false,
         "varovani_redidlo": null,
@@ -917,7 +923,8 @@
         "redeni": "volitelne",
         "duvod_neredeni": null,
         "redidla": [
-          "FR 1/1"
+          "FR 1/1",
+          "G5%"
         ],
         "redidlo_vyhradne": false,
         "varovani_redidlo": null,
@@ -987,7 +994,8 @@
         "redeni": "volitelne",
         "duvod_neredeni": null,
         "redidla": [
-          "FR 1/1"
+          "FR 1/1",
+          "G5%"
         ],
         "redidlo_vyhradne": false,
         "varovani_redidlo": null,
@@ -1598,7 +1606,8 @@
         "redeni": "volitelne",
         "duvod_neredeni": null,
         "redidla": [
-          "FR 1/1"
+          "FR 1/1",
+          "G5%"
         ],
         "redidlo_vyhradne": false,
         "varovani_redidlo": null,
@@ -1665,7 +1674,8 @@
         "redeni": "volitelne",
         "duvod_neredeni": null,
         "redidla": [
-          "FR 1/1"
+          "FR 1/1",
+          "G5%"
         ],
         "redidlo_vyhradne": false,
         "varovani_redidlo": null,
@@ -1800,7 +1810,8 @@
         "redeni": "volitelne",
         "duvod_neredeni": null,
         "redidla": [
-          "FR 1/1"
+          "FR 1/1",
+          "G5%"
         ],
         "redidlo_vyhradne": false,
         "varovani_redidlo": null,
@@ -2177,7 +2188,8 @@
         "redeni": "redit",
         "duvod_neredeni": null,
         "redidla": [
-          "FR 1/1"
+          "FR 1/1",
+          "G5%"
         ],
         "redidlo_vyhradne": false,
         "varovani_redidlo": null,
@@ -2259,7 +2271,8 @@
         "redeni": "redit",
         "duvod_neredeni": null,
         "redidla": [
-          "FR 1/1"
+          "FR 1/1",
+          "G5%"
         ],
         "redidlo_vyhradne": false,
         "varovani_redidlo": null,
@@ -2341,7 +2354,8 @@
         "redeni": "redit",
         "duvod_neredeni": null,
         "redidla": [
-          "FR 1/1"
+          "FR 1/1",
+          "G5%"
         ],
         "redidlo_vyhradne": false,
         "varovani_redidlo": null,
@@ -2432,7 +2446,8 @@
         "redeni": "volitelne",
         "duvod_neredeni": null,
         "redidla": [
-          "FR 1/1"
+          "FR 1/1",
+          "G5%"
         ],
         "redidlo_vyhradne": false,
         "varovani_redidlo": null,
@@ -2751,7 +2766,8 @@
         "redeni": "redit",
         "duvod_neredeni": null,
         "redidla": [
-          "FR 1/1"
+          "FR 1/1",
+          "G5%"
         ],
         "redidlo_vyhradne": false,
         "varovani_redidlo": null,
@@ -2835,8 +2851,8 @@
         "redidla": [
           "FR 1/1"
         ],
-        "redidlo_vyhradne": false,
-        "varovani_redidlo": null,
+        "redidlo_vyhradne": true,
+        "varovani_redidlo": "K nebulizaci se používá VÝHRADNĚ FR 1/1 (0,9% NaCl), nikdy G5%!",
         "vychozi": {
           "dospely": {
             "strikacka_ml": 5,
