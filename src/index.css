@@ -1,0 +1,171 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/archivo/wdth.css';
+@import '@fontsource/ibm-plex-mono/400.css';
+@import '@fontsource/ibm-plex-mono/600.css';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #f3f0e6;
+  --surface: #fffdf7;
+  --surface-2: #e9e5d8;
+  --ink: #13201a;
+  --muted: #56635b;
+  --line: #d3ccba;
+  --brand: #0c5a43;
+  --brand-strong: #08402f;
+  --on-brand: #f6f3ea;
+  --hivis: #e4c021;
+  --danger: #b0251c;
+  --danger-bg: #fbe3df;
+  --warn: #7f5200;
+  --warn-bg: #f9edc8;
+  --info: #1b5684;
+  --info-bg: #e0ecf5;
+  --ok: #0c6b3f;
+  --ok-bg: #dcf1e3;
+  --fr: #1d63a3;
+  --g5: #a8560b;
+  --drug: #0c5a43;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #0d1411;
+  --surface: #141d19;
+  --surface-2: #1b2722;
+  --ink: #e8efe9;
+  --muted: #97a69d;
+  --line: #2a3832;
+  --brand: #4ad39c;
+  --brand-strong: #7be3b8;
+  --on-brand: #0b1310;
+  --hivis: #f0d34c;
+  --danger: #ff7a6e;
+  --danger-bg: #3a1613;
+  --warn: #f2c25a;
+  --warn-bg: #2f240c;
+  --info: #80c1ee;
+  --info-bg: #11273a;
+  --ok: #5fe0a0;
+  --ok-bg: #0f2c1e;
+  --fr: #7cb6ef;
+  --g5: #f2a65a;
+  --drug: #4ad39c;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-brand: var(--brand);
+  --color-brand-strong: var(--brand-strong);
+  --color-on-brand: var(--on-brand);
+  --color-hivis: var(--hivis);
+  --color-danger: var(--danger);
+  --color-danger-bg: var(--danger-bg);
+  --color-warn: var(--warn);
+  --color-warn-bg: var(--warn-bg);
+  --color-info: var(--info);
+  --color-info-bg: var(--info-bg);
+  --color-ok: var(--ok);
+  --color-ok-bg: var(--ok-bg);
+  --color-fr: var(--fr);
+  --color-g5: var(--g5);
+  --color-drug: var(--drug);
+  --font-sans: 'Archivo Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+}
+
+html {
+  background: var(--bg);
+  color: var(--ink);
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-variation-settings: 'wdth' 100;
+  min-height: 100dvh;
+  background-image: radial-gradient(color-mix(in oklab, var(--line) 55%, transparent) 1px, transparent 1px);
+  background-size: 22px 22px;
+  background-attachment: fixed;
+}
+
+.font-wide {
+  font-variation-settings: 'wdth' 125;
+}
+.font-narrow {
+  font-variation-settings: 'wdth' 78;
+}
+
+/* reflexní páska – střídání zelené a signální žluté */
+.hivis-band {
+  background-image: linear-gradient(90deg, var(--brand) 50%, var(--hivis) 50%);
+  background-size: 28px 100%;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+input[type='number']::-webkit-inner-spin-button,
+input[type='number']::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type='number'] {
+  -moz-appearance: textfield;
+}
+
+:focus-visible {
+  outline: 3px solid var(--hivis);
+  outline-offset: 2px;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.rise {
+  animation: rise 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@keyframes pop {
+  0% {
+    transform: scale(0.96);
+  }
+  60% {
+    transform: scale(1.02);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+.pop {
+  animation: pop 0.3s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rise,
+  .pop {
+    animation: none;
+  }
+}
+
+details > summary {
+  list-style: none;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
