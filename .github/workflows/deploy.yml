@@ -1,0 +1,48 @@
+name: Nasazeni na GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Stažení kódu
+        uses: actions/checkout@v4
+      - name: Nastavení Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: 'npm'
+      - name: Instalace balíčků
+        run: npm ci
+      - name: Sestavení webu
+        run: npm run build
+      - name: Příprava pro GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Nahrání hotového webu
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: './dist'
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Spuštění webu
+        id: deployment
+        uses: actions/deploy-pages@v4
