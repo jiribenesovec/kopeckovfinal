@@ -1,11 +1,11 @@
 import { useCallback, useMemo, useState } from 'react'
-import { ArrowDown, Baby, BookOpen, Briefcase, Check, RotateCcw, Star, User } from 'lucide-react'
+import { ArrowDown, Baby, BookOpen, Briefcase, Check, ChevronDown, RotateCcw, Star, User } from 'lucide-react'
 import { davkaPro, maDavku, najdiLek, skupinyLeku } from '../lib/data'
 import type { Lek, Predvolba, Skupina } from '../lib/types'
 import { fmtCislo, fmtObjem, fmtRychlost, parseCislo, ug, zaokrouhli } from '../lib/format'
 import { predvolbyPro, spocitej } from '../lib/vypocet'
 import { odpovidaHmotnosti } from '../lib/trenazer'
-import { Callout, Card, Chip, Dialog, Label, Neuvedeno, RedidloBadge, Segmented, Stepper, VlastniAmpuleStitek, cx } from './ui'
+import { Callout, Chip, CollapsibleCard, Dialog, Label, Neuvedeno, RedidloBadge, Segmented, Stepper, VlastniAmpuleStitek, cx } from './ui'
 import { jeVlastniAmpule, popisAmpule, pridejPolozku, sKonfiguraci, type PolozkaBrasny } from '../lib/brasna'
 import { TypBadge, VyberLeku } from './VyberLeku'
 import { PodaniKarta, PostupVypoctu, PripravaKarta, VarovaniSeznam } from './Vysledky'
@@ -29,6 +29,12 @@ interface Nastaveni {
 const txt = (x: number) => String(x).replace('.', ',')
 
 const VAHA_VYCHOZI: Record<Skupina, number> = { dospely: 80, dite: 20 }
+
+function popisRedidla(r: string): string {
+  if (/G\s?5/i.test(r)) return '5% glukóza'
+  if (/FR/i.test(r)) return '0,9% NaCl'
+  return ''
+}
 
 function vychoziPredvolba(predvolby: Predvolba[], w: number): number | null {
   if (!predvolby.length) return null
@@ -212,6 +218,18 @@ export function Kalkulacka({ pocatecniLek, polozka }: { pocatecniLek?: string | 
         : `${fmtRychlost(vysledek.podani.rychlostMlH!)} ml/h`
       : null
 
+  const souhrnPripravy = (() => {
+    if (!lek || !n) return undefined
+    const neredi = lek.vypocet.redeni === 'neredit' || (lek.vypocet.redeni === 'volitelne' && !n.redit)
+    const casti: string[] = []
+    if (!(lek.typ_podani === 'infuze' && lek.vypocet.redeni === 'neredit')) casti.push(`${n.objem} ml`)
+    if (lek.typ_podani === 'bolus' || lek.typ_podani === 'perfuzor') casti.push(`${fmtCislo(n.pocet)} amp.`)
+    if (neredi) casti.push('neředí se')
+    else if (n.redidlo) casti.push(n.redidlo)
+    if (lek.typ_podani === 'infuze' && n.doba) casti.push(`${n.doba} min`)
+    return casti.join(' · ')
+  })()
+
   return (
     <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:items-start lg:gap-6">
       <div className="space-y-4">
@@ -227,7 +245,8 @@ export function Kalkulacka({ pocatecniLek, polozka }: { pocatecniLek?: string | 
             </button>
           </div>
         )}
-        <Card kicker="Lék" title="Výběr léku a indikace">
+
+        <CollapsibleCard kicker="Lék" title="Výběr léku a indikace" summary={lek?.lek} defaultOpen>
           <VyberLeku lek={lek} onChange={zvolLek} />
           {lek && skupinaLeku && (
             <div className="mt-4">
@@ -256,11 +275,16 @@ export function Kalkulacka({ pocatecniLek, polozka }: { pocatecniLek?: string | 
               </div>
             </div>
           )}
-        </Card>
+        </CollapsibleCard>
 
         {lek && n && (
           <>
-            <Card kicker="Pacient" title="Věková skupina a hmotnost">
+            <CollapsibleCard
+              kicker="Pacient"
+              title="Věková skupina a hmotnost"
+              summary={`${skupina === 'dospely' ? 'Dospělý' : 'Dítě'} · ${w > 0 ? `${fmtCislo(w)} kg` : '–'}`}
+              defaultOpen
+            >
               <Segmented
                 size="lg"
                 ariaLabel="Věková skupina"
@@ -290,9 +314,14 @@ export function Kalkulacka({ pocatecniLek, polozka }: { pocatecniLek?: string | 
                   ))}
                 </div>
               </div>
-            </Card>
+            </CollapsibleCard>
 
-            <Card kicker="Dávka" title={skupina === 'dospely' ? 'Dávka – dospělý' : 'Dávka – dítě'}>
+            <CollapsibleCard
+              kicker="Dávka"
+              title={skupina === 'dospely' ? 'Dávka – dospělý' : 'Dávka – dítě'}
+              summary={maDav && n.davka ? `${n.davka.replace('.', ',')} ${ug(n.jednotka)}` : 'neuvedeno'}
+              defaultOpen
+            >
               <p className="mb-3 rounded-lg bg-surface-2 px-3 py-2 text-sm">
                 <span className="font-semibold">Podklady: </span>
                 {ug(rozsah?.text) || <Neuvedeno />}
@@ -343,60 +372,15 @@ export function Kalkulacka({ pocatecniLek, polozka }: { pocatecniLek?: string | 
                   />
                 </>
               )}
-            </Card>
+            </CollapsibleCard>
 
             {maDav && (
-              <Card kicker="Příprava" title={lek.typ_podani === 'infuze' ? 'Infuze' : lek.typ_podani === 'nebulizace' ? 'Nebulizátor' : 'Stříkačka a ampule'}>
-                <div className={cx('mb-4 rounded-xl border-2 p-3', vlastni ? 'border-dashed border-warn/60' : 'border-line')}>
-                  <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
-                    <p className="text-sm font-semibold">Dostupná {lek.vypocet.rozpusteni ? 'lahvička' : 'ampule'}</p>
-                    {vlastni ? <VlastniAmpuleStitek /> : <span className="text-xs text-muted">dle podkladů: {ug(lek.baleni_ampule)}</span>}
-                  </div>
-                  <div className="grid gap-3 sm:grid-cols-2">
-                    <div>
-                      <Label htmlFor="amp-mnozstvi">Množství v 1 {lek.vypocet.rozpusteni ? 'balení' : 'ampuli'}</Label>
-                      <Stepper
-                        id="amp-mnozstvi"
-                        value={n.mnozstviAmp}
-                        onChange={(s) => upd({ mnozstviAmp: s })}
-                        onStep={(d) => {
-                          const v = parseCislo(n.mnozstviAmp) ?? 0
-                          const k = krokDavky(d < 0 ? v - 1e-9 : v)
-                          upd({ mnozstviAmp: txt(Math.max(k, zaokrouhli(v + d * k, 4))) })
-                        }}
-                        unit={ug(lek.vypocet.jednotka_mnozstvi)}
-                      />
-                    </div>
-                    <div>
-                      <Label htmlFor="amp-objem">{lek.vypocet.rozpusteni ? 'Objem po rozpuštění' : 'Objem 1 ampule'}</Label>
-                      <Stepper
-                        id="amp-objem"
-                        value={n.objemAmp}
-                        onChange={(s) => upd({ objemAmp: s })}
-                        onStep={(d) => upd({ objemAmp: txt(krokObjemu(parseCislo(n.objemAmp) ?? 0, d)) })}
-                        unit="ml"
-                      />
-                    </div>
-                  </div>
-                  <div className="mt-2 flex flex-wrap items-center justify-between gap-2 text-sm">
-                    {ampuleOk ? (
-                      <span className="text-muted">
-                        Koncentrace ampule: <strong className="tabular font-mono text-ink">{fmtCislo(mAmp! / vAmp!)} {ug(lek.vypocet.jednotka_mnozstvi)}/ml</strong>
-                      </span>
-                    ) : (
-                      <span className="font-semibold text-danger">Zadejte kladné množství i objem ampule.</span>
-                    )}
-                    {(vlastni || !ampuleOk) && (
-                      <button
-                        type="button"
-                        onClick={() => upd({ mnozstviAmp: txt(lek.vypocet.mnozstvi_v_ampuli), objemAmp: txt(lek.vypocet.objem_ampule_ml) })}
-                        className="inline-flex min-h-9 items-center gap-1.5 rounded-lg px-2 text-xs font-semibold text-muted hover:bg-surface-2 hover:text-ink"
-                      >
-                        <RotateCcw size={14} /> Vrátit dle podkladů
-                      </button>
-                    )}
-                  </div>
-                </div>
+              <CollapsibleCard
+                kicker="Příprava · kliknutím upravíte"
+                title={lek.typ_podani === 'infuze' ? 'Infuze a ředění' : lek.typ_podani === 'nebulizace' ? 'Nebulizátor a ředění' : 'Stříkačka, ředění a ampule'}
+                summary={souhrnPripravy}
+                defaultOpen={false}
+              >
                 {!(lek.typ_podani === 'infuze' && lek.vypocet.redeni === 'neredit') && (
                   <div className="mb-4">
                     <Label hint={`výchozí dle podkladů: ${lek.vypocet.vychozi[skupina].strikacka_ml} ml`}>
@@ -451,9 +435,21 @@ export function Kalkulacka({ pocatecniLek, polozka }: { pocatecniLek?: string | 
                 )}
                 {lek.vypocet.redidla.length > 0 && (n.redit || lek.typ_podani === 'infuze' || lek.typ_podani === 'nebulizace' || lek.vypocet.redeni === 'redit') && (
                   <div className="mb-4">
-                    <Label hint="z podkladů">Nosný roztok</Label>
+                    <Label hint="výběr ředidla">Nosný roztok</Label>
                     {lek.vypocet.redidla.length > 1 ? (
-                      <Segmented ariaLabel="Nosný roztok" value={n.redidlo ?? ''} onChange={(v) => upd({ redidlo: v })} options={lek.vypocet.redidla.map((r, i) => ({ value: r, label: r, sub: i === 0 ? 'primárně' : 'alternativa' }))} />
+                      <Segmented
+                        ariaLabel="Nosný roztok"
+                        value={n.redidlo ?? ''}
+                        onChange={(v) => upd({ redidlo: v })}
+                        options={lek.vypocet.redidla.map((r, i) => {
+                          const popis = popisRedidla(r)
+                          return {
+                            value: r,
+                            label: r,
+                            sub: [popis, i === 0 ? 'primárně' : ''].filter(Boolean).join(' · ') || undefined,
+                          }
+                        })}
+                      />
                     ) : (
                       <RedidloBadge nazev={lek.vypocet.redidla[0]} vyhradne={lek.vypocet.redidlo_vyhradne} />
                     )}
@@ -461,18 +457,75 @@ export function Kalkulacka({ pocatecniLek, polozka }: { pocatecniLek?: string | 
                   </div>
                 )}
                 {lek.typ_podani === 'infuze' && lek.vypocet.infuze && (
-                  <div>
+                  <div className="mb-4">
                     <Label htmlFor="doba" hint={`podklady: ${lek.vypocet.infuze[skupina].od === lek.vypocet.infuze[skupina].do ? lek.vypocet.infuze[skupina].od : `${lek.vypocet.infuze[skupina].od}–${lek.vypocet.infuze[skupina].do}`} min`}>
                       Doba podání
                     </Label>
                     <Stepper id="doba" value={n.doba} onChange={(s) => upd({ doba: s })} onStep={(d) => upd({ doba: String(Math.max(1, (parseCislo(n.doba) ?? 0) + d * 5)) })} unit="min" inputMode="numeric" />
                   </div>
                 )}
+
+                <details className={cx('group rounded-xl border-2', vlastni ? 'border-dashed border-warn/60' : 'border-line')} open={vlastni || !ampuleOk}>
+                  <summary className="flex min-h-11 cursor-pointer items-center justify-between gap-2 px-3 py-2 text-sm font-semibold">
+                    <span className="flex flex-wrap items-center gap-2">
+                      <span>Dostupná {lek.vypocet.rozpusteni ? 'lahvička' : 'ampule'}</span>
+                      {vlastni ? <VlastniAmpuleStitek /> : <span className="font-normal text-xs text-muted">({ug(lek.baleni_ampule)})</span>}
+                    </span>
+                    <ChevronDown size={18} className="shrink-0 text-muted transition-transform group-open:rotate-180" />
+                  </summary>
+                  <div className="border-t border-line/60 p-3">
+                    <div className="grid gap-3 sm:grid-cols-2">
+                      <div>
+                        <Label htmlFor="amp-mnozstvi">Množství v 1 {lek.vypocet.rozpusteni ? 'balení' : 'ampuli'}</Label>
+                        <Stepper
+                          id="amp-mnozstvi"
+                          value={n.mnozstviAmp}
+                          onChange={(s) => upd({ mnozstviAmp: s })}
+                          onStep={(d) => {
+                            const v = parseCislo(n.mnozstviAmp) ?? 0
+                            const k = krokDavky(d < 0 ? v - 1e-9 : v)
+                            upd({ mnozstviAmp: txt(Math.max(k, zaokrouhli(v + d * k, 4))) })
+                          }}
+                          unit={ug(lek.vypocet.jednotka_mnozstvi)}
+                        />
+                      </div>
+                      <div>
+                        <Label htmlFor="amp-objem">{lek.vypocet.rozpusteni ? 'Objem po rozpuštění' : 'Objem 1 ampule'}</Label>
+                        <Stepper
+                          id="amp-objem"
+                          value={n.objemAmp}
+                          onChange={(s) => upd({ objemAmp: s })}
+                          onStep={(d) => upd({ objemAmp: txt(krokObjemu(parseCislo(n.objemAmp) ?? 0, d)) })}
+                          unit="ml"
+                        />
+                      </div>
+                    </div>
+                    <div className="mt-2 flex flex-wrap items-center justify-between gap-2 text-sm">
+                      {ampuleOk ? (
+                        <span className="text-muted">
+                          Koncentrace ampule: <strong className="tabular font-mono text-ink">{fmtCislo(mAmp! / vAmp!)} {ug(lek.vypocet.jednotka_mnozstvi)}/ml</strong>
+                        </span>
+                      ) : (
+                        <span className="font-semibold text-danger">Zadejte kladné množství i objem ampule.</span>
+                      )}
+                      {(vlastni || !ampuleOk) && (
+                        <button
+                          type="button"
+                          onClick={() => upd({ mnozstviAmp: txt(lek.vypocet.mnozstvi_v_ampuli), objemAmp: txt(lek.vypocet.objem_ampule_ml) })}
+                          className="inline-flex min-h-9 items-center gap-1.5 rounded-lg px-2 text-xs font-semibold text-muted hover:bg-surface-2 hover:text-ink"
+                        >
+                          <RotateCcw size={14} /> Vrátit dle podkladů
+                        </button>
+                      )}
+                    </div>
+                  </div>
+                </details>
+
                 <button
                   type="button"
                   onClick={otevriUlozeni}
                   disabled={!ampuleOk}
-                  className="mt-5 flex min-h-13 w-full items-center justify-center gap-2 rounded-xl border-2 border-hivis bg-hivis/15 px-4 py-3 text-base font-bold transition-transform active:scale-[0.98] disabled:opacity-40"
+                  className="mt-4 flex min-h-13 w-full items-center justify-center gap-2 rounded-xl border-2 border-hivis bg-hivis/15 px-4 py-3 text-base font-bold transition-transform active:scale-[0.98] disabled:opacity-40"
                 >
                   <Star size={20} className="text-hivis" fill="currentColor" /> Uložit do Moje brašna
                 </button>
@@ -481,7 +534,7 @@ export function Kalkulacka({ pocatecniLek, polozka }: { pocatecniLek?: string | 
                     <Check size={16} /> Uloženo do brašny jako „{ulozeno}“
                   </p>
                 )}
-              </Card>
+              </CollapsibleCard>
             )}
           </>
         )}
@@ -509,14 +562,11 @@ export function Kalkulacka({ pocatecniLek, polozka }: { pocatecniLek?: string | 
             <PripravaKarta lek={lekK} v={vysledek} kapacita={n.objem} />
             <PodaniKarta lek={lekK} v={vysledek} davkaPopis={`${n.davka.replace('.', ',')} ${ug(n.jednotka)}`} />
             <PostupVypoctu v={vysledek} />
-            <VarovaniSeznam v={vysledek} />
-            {lek.poznamka && (
-              <div className="rounded-xl border-l-4 border-hivis bg-surface px-3.5 py-3 text-sm leading-snug">
-                <p className="mb-1 text-[11px] font-bold uppercase tracking-wider text-muted">Poznámka z podkladů</p>
-                {vlastni && <p className="mb-1 text-xs italic text-muted">Poznámka se vztahuje k ampuli z podkladů ({ug(lek.baleni_ampule)}).</p>}
-                {ug(lek.poznamka)}
-              </div>
-            )}
+            <VarovaniSeznam
+              v={vysledek}
+              poznamka={lek.poznamka}
+              poznamkaUpozorneni={vlastni ? `Poznámka se vztahuje k ampuli z podkladů (${ug(lek.baleni_ampule)}).` : undefined}
+            />
           </div>
         )}
         {lek && <PodkladyKarta lek={lek} />}
