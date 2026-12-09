@@ -1,10 +1,10 @@
 import type { ReactNode } from 'react'
-import { ChevronDown, Droplets, FlaskConical, Syringe as SyringeIcon, Timer } from 'lucide-react'
+import { Droplets, FlaskConical, Syringe as SyringeIcon, Timer } from 'lucide-react'
 import type { Lek } from '../lib/types'
 import type { Vysledek } from '../lib/vypocet'
 import { fmtKoncentrace } from '../lib/vypocet'
 import { fmtCislo, fmtObjem, fmtRychlost, ug } from '../lib/format'
-import { Callout, Card, RedidloBadge, cx } from './ui'
+import { Callout, CollapsibleCard, RedidloBadge, cx } from './ui'
 import { Strikacka, Vak } from './Strikacka'
 
 const amp = (n: number) => `${fmtCislo(n)} amp.`
@@ -15,8 +15,14 @@ export function PripravaKarta({ lek, v, kapacita }: { lek: Lek; v: Vysledek; kap
   const jeVak = v.typ === 'infuze'
   const nazevNadoby = v.typ === 'infuze' ? 'infuze' : v.typ === 'nebulizace' ? 'nebulizátoru' : 'stříkačky'
   const nedoplnuje = p.vRedidla <= 0.0001
+  const souhrn = nedoplnuje ? `${fmtObjem(p.vLeku)} ml · neředí se` : `${fmtObjem(p.vLeku)} + ${fmtObjem(p.vRedidla)} ml ${p.redidlo ?? ''}`.trim()
   return (
-    <Card kicker="1 · Příprava" title={v.typ === 'infuze' ? 'Příprava infuze' : v.typ === 'nebulizace' ? 'Příprava nebulizátoru' : 'Příprava stříkačky'}>
+    <CollapsibleCard
+      kicker="1 · Příprava"
+      title={v.typ === 'infuze' ? 'Příprava infuze' : v.typ === 'nebulizace' ? 'Příprava nebulizátoru' : 'Příprava stříkačky'}
+      summary={souhrn}
+      defaultOpen
+    >
       <div className={cx('mb-4', jeVak ? 'flex justify-center' : '')}>
         {jeVak ? (
           <Vak kapacita={kapacita} vLeku={p.vLeku} vRedidla={p.vRedidla} redidlo={p.redidlo} popis="Infuze" />
@@ -70,7 +76,7 @@ export function PripravaKarta({ lek, v, kapacita }: { lek: Lek; v: Vysledek; kap
           </p>
         </div>
       </div>
-    </Card>
+    </CollapsibleCard>
   )
 }
 
@@ -128,7 +134,13 @@ export function PodaniKarta({ lek, v, davkaPopis }: { lek: Lek; v: Vysledek; dav
     )
   }
   return (
-    <Card kicker="2 · Podání" title={v.typ === 'bolus' ? 'Objem k podání' : v.typ === 'nebulizace' ? 'Inhalace' : 'Rychlost podání'} className={cx(v.zastropovano && 'border-danger')}>
+    <CollapsibleCard
+      kicker="2 · Podání"
+      title={v.typ === 'bolus' ? 'Objem k podání' : v.typ === 'nebulizace' ? 'Inhalace' : 'Rychlost podání'}
+      summary={`${hlavni} ${jednotka}`}
+      defaultOpen
+      className={cx(v.zastropovano && 'border-danger')}
+    >
       <div className="pop flex items-end gap-2" key={`${hlavni}${jednotka}`}>
         <span className="tabular font-mono text-6xl font-semibold leading-none tracking-tight text-brand sm:text-7xl">{hlavni}</span>
         <span className="pb-1.5 font-mono text-2xl font-semibold text-muted">{jednotka}</span>
@@ -148,21 +160,14 @@ export function PodaniKarta({ lek, v, davkaPopis }: { lek: Lek; v: Vysledek; dav
           {v.zastropovano ? `Zastropováno na max. ${fmtCislo(v.davkaFinalni)} ${ug(v.jednotka)}${v.typ === 'perfuzor' ? '/h' : ''}` : 'Navýšeno na min. dávku'}
         </p>
       )}
-    </Card>
+    </CollapsibleCard>
   )
 }
 
 export function PostupVypoctu({ v, otevreno = false }: { v: Vysledek; otevreno?: boolean }) {
   return (
-    <details className="group rounded-2xl border border-line bg-surface" open={otevreno}>
-      <summary className="flex min-h-14 cursor-pointer items-center justify-between gap-3 px-4 sm:px-5">
-        <span>
-          <span className="block font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-muted">3 · Postup výpočtu</span>
-          <span className="font-wide text-lg font-bold">Krok za krokem</span>
-        </span>
-        <ChevronDown className="transition-transform group-open:rotate-180" />
-      </summary>
-      <ol className="space-y-0 px-4 pb-5 sm:px-5">
+    <CollapsibleCard kicker="3 · Postup výpočtu" title="Krok za krokem" summary={`${v.kroky.length} kroků`} defaultOpen={otevreno}>
+      <ol className="space-y-0">
         {v.kroky.map((k, i) => (
           <li key={i} className="relative border-l-2 border-line pb-4 pl-5 last:pb-0">
             <span className="absolute -left-[11px] top-0 grid size-5 place-items-center rounded-full bg-ink font-mono text-[10px] font-bold text-bg">{i + 1}</span>
@@ -172,21 +177,38 @@ export function PostupVypoctu({ v, otevreno = false }: { v: Vysledek; otevreno?:
           </li>
         ))}
       </ol>
-      <p className="px-4 pb-4 text-xs text-muted sm:px-5">Zaokrouhlení: objemy ≥ 1 ml na 1 desetinné místo, objemy pod 1 ml na 2 desetinná místa. Výpočet probíhá s nezaokrouhlenými hodnotami.</p>
-    </details>
+      <p className="mt-4 text-xs text-muted">Zaokrouhlení: objemy ≥ 1 ml na 1 desetinné místo, objemy pod 1 ml na 2 desetinná místa. Výpočet probíhá s nezaokrouhlenými hodnotami.</p>
+    </CollapsibleCard>
   )
 }
 
-export function VarovaniSeznam({ v }: { v: Vysledek }) {
-  if (!v.varovani.length) return null
+export function VarovaniSeznam({ v, poznamka, poznamkaUpozorneni }: { v: Vysledek; poznamka?: string; poznamkaUpozorneni?: string }) {
+  const maPoznamku = Boolean(poznamka && poznamka.trim())
+  const pocet = v.varovani.length + (maPoznamku ? 1 : 0)
+  if (!pocet) return null
+  const maKriticke = v.varovani.some((w) => w.uroven === 'danger')
   return (
-    <div className="space-y-2" aria-label="Bezpečnostní upozornění">
-      <p className="px-1 font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-muted">4 · Bezpečnostní upozornění</p>
-      {v.varovani.map((w, i) => (
-        <Callout key={i} uroven={w.uroven}>
-          {w.text}
-        </Callout>
-      ))}
-    </div>
+    <CollapsibleCard
+      kicker="4 · Upozornění a poznámky"
+      title="Bezpečnostní upozornění"
+      summary={`${pocet} ${pocet === 1 ? 'položka' : pocet <= 4 ? 'položky' : 'položek'}`}
+      defaultOpen={maKriticke}
+      className={cx(maKriticke && 'border-danger/60')}
+    >
+      <div className="space-y-2.5" aria-label="Bezpečnostní upozornění">
+        {v.varovani.map((w, i) => (
+          <Callout key={i} uroven={w.uroven}>
+            {w.text}
+          </Callout>
+        ))}
+        {maPoznamku && (
+          <div className="rounded-xl border-l-4 border-hivis bg-surface-2 px-3.5 py-3 text-sm leading-snug">
+            <p className="mb-1 text-[11px] font-bold uppercase tracking-wider text-muted">Poznámka z podkladů</p>
+            {poznamkaUpozorneni && <p className="mb-1 text-xs italic text-muted">{poznamkaUpozorneni}</p>}
+            {ug(poznamka!)}
+          </div>
+        )}
+      </div>
+    </CollapsibleCard>
   )
 }
