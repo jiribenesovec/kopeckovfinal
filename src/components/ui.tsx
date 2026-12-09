@@ -1,5 +1,5 @@
-import { useEffect, useRef, type ReactNode } from 'react'
-import { AlertOctagon, AlertTriangle, Info, Minus, Plus, Wrench, X } from 'lucide-react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { AlertOctagon, AlertTriangle, ChevronDown, Info, Minus, Plus, Wrench, X } from 'lucide-react'
 import type { Varovani } from '../lib/vypocet'
 
 export function cx(...c: (string | false | null | undefined)[]) {
@@ -19,6 +19,46 @@ export function Card({ children, className, title, kicker, right }: { children: 
         </header>
       )}
       <div className="p-4 sm:p-5">{children}</div>
+    </section>
+  )
+}
+
+export function CollapsibleCard({
+  children,
+  className,
+  title,
+  kicker,
+  summary,
+  defaultOpen = true,
+}: {
+  children: ReactNode
+  className?: string
+  title: ReactNode
+  kicker?: string
+  summary?: ReactNode
+  defaultOpen?: boolean
+}) {
+  const [open, setOpen] = useState(defaultOpen)
+  return (
+    <section className={cx('overflow-hidden rounded-2xl border border-line bg-surface shadow-[0_1px_0_var(--line)]', className)}>
+      <button
+        type="button"
+        aria-expanded={open}
+        onClick={() => setOpen((v) => !v)}
+        className="flex min-h-14 w-full items-center justify-between gap-3 px-4 py-3.5 text-left transition-colors hover:bg-surface-2/60 sm:px-5"
+      >
+        <span className="min-w-0 flex-1">
+          {kicker && <span className="block font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-muted">{kicker}</span>}
+          <span className="block font-wide text-lg font-bold leading-tight">{title}</span>
+        </span>
+        {summary && (
+          <span className="max-w-[46%] truncate rounded-lg bg-surface-2 px-2.5 py-1 font-mono text-xs font-semibold text-muted">
+            {summary}
+          </span>
+        )}
+        <ChevronDown size={20} className={cx('shrink-0 text-muted transition-transform duration-200', open && 'rotate-180')} />
+      </button>
+      {open && <div className="border-t border-line/60 px-4 pb-4 pt-3.5 sm:px-5 sm:pb-5">{children}</div>}
     </section>
   )
 }
