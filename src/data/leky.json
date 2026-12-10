@@ -3019,6 +3019,2459 @@
         "infuze": null,
         "nebulizace": null
       }
+    },
+    {
+      "id": "metoprolol",
+      "lek": "Metoprolol (Betaloc)",
+      "skupina": "Metoprolol (Betaloc)",
+      "baleni_ampule": "5 mg / 5 ml",
+      "koncentrace_ampule": {
+        "hodnota": 1,
+        "jednotka": "mg/ml"
+      },
+      "typ_podani": "bolus",
+      "cesta_podani": "i.v.",
+      "indikace": "Pravidelná SVT, FiS/flutter síní s rychlou odpovědí komor",
+      "davka_dospely": {
+        "text": "2.5–5 mg pomalu i.v. (1–2 mg/min, opakovat po 5 min do max. 15 mg)",
+        "min": 2.5,
+        "max": 5,
+        "jednotka": "mg"
+      },
+      "davka_dite": {
+        "text": "v PNP se standardně nepodává",
+        "min": null,
+        "max": null,
+        "jednotka": null
+      },
+      "max_jednotliva_davka": "5 mg (celková max. 15 mg)",
+      "vychozi_strikacka_ml": 5,
+      "pocet_ampuli_do_strikacky": 1,
+      "nosny_roztok": "neředí se",
+      "vysledna_koncentrace_ve_strikacce": "1 mg/ml",
+      "poznamka": "Podávat pomalu i.v. rychlostí 1–2 mg/min za monitorace EKG a TK. KI: bradykardie, AV blok II.–III. st., hypotenze, těžké astma.",
+      "vypocet": {
+        "jednotka_mnozstvi": "mg",
+        "koncentrace_ampule": 1,
+        "objem_ampule_ml": 5,
+        "mnozstvi_v_ampuli": 5,
+        "rozpusteni": null,
+        "redeni": "neredit",
+        "duvod_neredeni": "Hotový roztok 1 mg/ml – podává se pomalu neředěný.",
+        "redidla": [],
+        "redidlo_vyhradne": false,
+        "varovani_redidlo": null,
+        "vychozi": {
+          "dospely": {
+            "strikacka_ml": 5,
+            "pocet_ampuli": 1,
+            "redit": false
+          },
+          "dite": {
+            "strikacka_ml": 5,
+            "pocet_ampuli": 1,
+            "redit": false
+          }
+        },
+        "max_dospely": {
+          "hodnota": 5,
+          "jednotka": "mg"
+        },
+        "max_dite": null,
+        "min_dite": null,
+        "predvolby_dospely": [
+          {
+            "hodnota": 2.5,
+            "popis": "úvodní dávka"
+          },
+          {
+            "hodnota": 5,
+            "popis": "plná jednotlivá dávka"
+          }
+        ],
+        "predvolby_dite": null,
+        "infuze": null,
+        "nebulizace": null
+      }
+    },
+    {
+      "id": "nitroglycerin",
+      "lek": "Nitroglycerin (Perlinganit)",
+      "skupina": "Nitroglycerin (Perlinganit)",
+      "baleni_ampule": "10 mg / 10 ml",
+      "koncentrace_ampule": {
+        "hodnota": 1,
+        "jednotka": "mg/ml"
+      },
+      "typ_podani": "perfuzor",
+      "cesta_podani": "i.v.",
+      "indikace": "Akutní kardiální plicní edém s hypertenzí, nestabilní AP / IM",
+      "davka_dospely": {
+        "text": "10–200 ug/min i.v. (titračně dle TK; max. 200 ug/min)",
+        "min": 10,
+        "max": 200,
+        "jednotka": "ug/min"
+      },
+      "davka_dite": {
+        "text": "v PNP se standardně nepodává",
+        "min": null,
+        "max": null,
+        "jednotka": null
+      },
+      "max_jednotliva_davka": "200 ug/min",
+      "vychozi_strikacka_ml": 50,
+      "pocet_ampuli_do_strikacky": 1,
+      "nosny_roztok": "FR 1/1 (nebo G5%)",
+      "vysledna_koncentrace_ve_strikacce": "0.2 mg/ml (200 ug/ml)",
+      "poznamka": "1 ampule (10 mg = 10 ml) + 40 ml FR 1/1 do 50ml stříkačky -> konc. 200 ug/ml (při 20 ug/min = 6 ml/h). KI: sTK < 90 mmHg, infarkt pravé komory, inhibitory PDE-5 (sildenafil).",
+      "vypocet": {
+        "jednotka_mnozstvi": "mg",
+        "koncentrace_ampule": 1,
+        "objem_ampule_ml": 10,
+        "mnozstvi_v_ampuli": 10,
+        "rozpusteni": null,
+        "redeni": "redit",
+        "duvod_neredeni": null,
+        "redidla": [
+          "FR 1/1",
+          "G5%"
+        ],
+        "redidlo_vyhradne": false,
+        "varovani_redidlo": null,
+        "vychozi": {
+          "dospely": {
+            "strikacka_ml": 50,
+            "pocet_ampuli": 1,
+            "redit": true
+          },
+          "dite": {
+            "strikacka_ml": 50,
+            "pocet_ampuli": 1,
+            "redit": true
+          }
+        },
+        "max_dospely": {
+          "hodnota": 200,
+          "jednotka": "ug/min"
+        },
+        "max_dite": null,
+        "min_dite": null,
+        "predvolby_dospely": [
+          {
+            "hodnota": 10,
+            "popis": "startovací dávka"
+          },
+          {
+            "hodnota": 50,
+            "popis": "střední dávka"
+          },
+          {
+            "hodnota": 100,
+            "popis": "vyšší dávka"
+          }
+        ],
+        "predvolby_dite": null,
+        "infuze": null,
+        "nebulizace": null
+      }
+    },
+    {
+      "id": "verapamil",
+      "lek": "Verapamil (Isoptin)",
+      "skupina": "Verapamil (Isoptin)",
+      "baleni_ampule": "5 mg / 2 ml",
+      "koncentrace_ampule": {
+        "hodnota": 2.5,
+        "jednotka": "mg/ml"
+      },
+      "typ_podani": "bolus",
+      "cesta_podani": "i.v.",
+      "indikace": "Pravidelná úzkokomplexová SVT nereagující na vagové manévry a adenosin",
+      "davka_dospely": {
+        "text": "2.5–5 mg pomalu i.v. během 2 min (lze opakovat po 15–30 min do max. 10 mg)",
+        "min": 2.5,
+        "max": 5,
+        "jednotka": "mg"
+      },
+      "davka_dite": {
+        "text": "v PNP se standardně nepodává (u kojenců KI)",
+        "min": null,
+        "max": null,
+        "jednotka": null
+      },
+      "max_jednotliva_davka": "5 mg (celková max. 10 mg)",
+      "vychozi_strikacka_ml": 5,
+      "pocet_ampuli_do_strikacky": 1,
+      "nosny_roztok": "neředí se (nebo doředit FR 1/1 na 5 ml)",
+      "vysledna_koncentrace_ve_strikacce": "2.5 mg/ml (neředěný) / 1 mg/ml (1 amp + 3 ml FR 1/1)",
+      "poznamka": "Podávat pomalu i.v. (alespoň 2 min, u seniorů 3 min). NIKDY nekombinovat i.v. s beta-blokátory a nepodávat u širokokomplexové tachykardie nebo WPW syndromu!",
+      "vypocet": {
+        "jednotka_mnozstvi": "mg",
+        "koncentrace_ampule": 2.5,
+        "objem_ampule_ml": 2,
+        "mnozstvi_v_ampuli": 5,
+        "rozpusteni": null,
+        "redeni": "volitelne",
+        "duvod_neredeni": null,
+        "redidla": [
+          "FR 1/1",
+          "G5%"
+        ],
+        "redidlo_vyhradne": false,
+        "varovani_redidlo": null,
+        "vychozi": {
+          "dospely": {
+            "strikacka_ml": 5,
+            "pocet_ampuli": 1,
+            "redit": false
+          },
+          "dite": {
+            "strikacka_ml": 5,
+            "pocet_ampuli": 1,
+            "redit": true
+          }
+        },
+        "max_dospely": {
+          "hodnota": 5,
+          "jednotka": "mg"
+        },
+        "max_dite": null,
+        "min_dite": null,
+        "predvolby_dospely": [
+          {
+            "hodnota": 2.5,
+            "popis": "nižší / starší pacient"
+          },
+          {
+            "hodnota": 5,
+            "popis": "standardní dávka"
+          }
+        ],
+        "predvolby_dite": null,
+        "infuze": null,
+        "nebulizace": null
+      }
+    },
+    {
+      "id": "esmolol",
+      "lek": "Esmolol (Brevibloc)",
+      "skupina": "Esmolol (Brevibloc)",
+      "baleni_ampule": "100 mg / 10 ml",
+      "koncentrace_ampule": {
+        "hodnota": 10,
+        "jednotka": "mg/ml"
+      },
+      "typ_podani": "bolus",
+      "cesta_podani": "i.v.",
+      "indikace": "Akutní supraventrikulární tachykardie, akutní tachykardie a hypertenze",
+      "davka_dospely": {
+        "text": "0.5 mg/kg i.v. během 1 min (max. 50 mg)",
+        "min": 0.5,
+        "max": 0.5,
+        "jednotka": "mg/kg"
+      },
+      "davka_dite": {
+        "text": "0.5 mg/kg i.v. během 1 min (max. 50 mg)",
+        "min": 0.5,
+        "max": 0.5,
+        "jednotka": "mg/kg"
+      },
+      "max_jednotliva_davka": "50 mg",
+      "vychozi_strikacka_ml": 10,
+      "pocet_ampuli_do_strikacky": 1,
+      "nosny_roztok": "neředí se",
+      "vysledna_koncentrace_ve_strikacce": "10 mg/ml",
+      "poznamka": "Ultrakrátce působící kardioselektivní beta-blokátor (poločas cca 9 min). Hotový roztok 10 mg/ml se podává neředěný během 1 minuty.",
+      "vypocet": {
+        "jednotka_mnozstvi": "mg",
+        "koncentrace_ampule": 10,
+        "objem_ampule_ml": 10,
+        "mnozstvi_v_ampuli": 100,
+        "rozpusteni": null,
+        "redeni": "neredit",
+        "duvod_neredeni": "Hotový roztok 10 mg/ml – podává se neředěný.",
+        "redidla": [],
+        "redidlo_vyhradne": false,
+        "varovani_redidlo": null,
+        "vychozi": {
+          "dospely": {
+            "strikacka_ml": 10,
+            "pocet_ampuli": 1,
+            "redit": false
+          },
+          "dite": {
+            "strikacka_ml": 10,
+            "pocet_ampuli": 1,
+            "redit": false
+          }
+        },
+        "max_dospely": {
+          "hodnota": 50,
+          "jednotka": "mg"
+        },
+        "max_dite": {
+          "hodnota": 50,
+          "jednotka": "mg"
+        },
+        "min_dite": null,
+        "predvolby_dospely": null,
+        "predvolby_dite": null,
+        "infuze": null,
+        "nebulizace": null
+      }
+    },
+    {
+      "id": "esketamin_analgezie",
+      "lek": "Esketamin (Ketanest S) - analgezie",
+      "skupina": "Esketamin (Ketanest S)",
+      "baleni_ampule": "25 mg / 5 ml",
+      "koncentrace_ampule": {
+        "hodnota": 5,
+        "jednotka": "mg/ml"
+      },
+      "typ_podani": "bolus",
+      "cesta_podani": "i.v. / i.o.",
+      "indikace": "Analgezie a analgosedace (trauma, vyproštění, popáleniny)",
+      "davka_dospely": {
+        "text": "0.125–0.25 mg/kg i.v. (max. 25 mg)",
+        "min": 0.125,
+        "max": 0.25,
+        "jednotka": "mg/kg"
+      },
+      "davka_dite": {
+        "text": "0.125–0.25 mg/kg i.v. (max. 25 mg)",
+        "min": 0.125,
+        "max": 0.25,
+        "jednotka": "mg/kg"
+      },
+      "max_jednotliva_davka": "25 mg",
+      "vychozi_strikacka_ml": 5,
+      "pocet_ampuli_do_strikacky": 1,
+      "nosny_roztok": "neředí se (5 mg/ml; u dětí lze doředit na 1 mg/ml)",
+      "vysledna_koncentrace_ve_strikacce": "5 mg/ml (neředěný) / 1 mg/ml (1 amp + 20 ml FR 1/1)",
+      "poznamka": "S-enantiomer ketaminu je 2× účinnější než racemický ketamin -> podává se poloviční dávka! V ČR dostupná balení 25 mg/5 ml (5 mg/ml) a 50 mg/2 ml (25 mg/ml).",
+      "vypocet": {
+        "jednotka_mnozstvi": "mg",
+        "koncentrace_ampule": 5,
+        "objem_ampule_ml": 5,
+        "mnozstvi_v_ampuli": 25,
+        "rozpusteni": null,
+        "redeni": "volitelne",
+        "duvod_neredeni": null,
+        "redidla": [
+          "FR 1/1",
+          "G5%"
+        ],
+        "redidlo_vyhradne": false,
+        "varovani_redidlo": null,
+        "vychozi": {
+          "dospely": {
+            "strikacka_ml": 5,
+            "pocet_ampuli": 1,
+            "redit": false
+          },
+          "dite": {
+            "strikacka_ml": 10,
+            "pocet_ampuli": 1,
+            "redit": true
+          }
+        },
+        "max_dospely": {
+          "hodnota": 25,
+          "jednotka": "mg"
+        },
+        "max_dite": {
+          "hodnota": 25,
+          "jednotka": "mg"
+        },
+        "min_dite": null,
+        "predvolby_dospely": null,
+        "predvolby_dite": null,
+        "infuze": null,
+        "nebulizace": null
+      }
+    },
+    {
+      "id": "esketamin_rsi",
+      "lek": "Esketamin (Ketanest S) - RSI",
+      "skupina": "Esketamin (Ketanest S)",
+      "baleni_ampule": "50 mg / 2 ml",
+      "koncentrace_ampule": {
+        "hodnota": 25,
+        "jednotka": "mg/ml"
+      },
+      "typ_podani": "bolus",
+      "cesta_podani": "i.v. / i.o.",
+      "indikace": "Úvod do celkové anestezie (RSI) - zejména u oběhově nestabilních pacientů",
+      "davka_dospely": {
+        "text": "0.5–1 mg/kg i.v. (max. 100 mg)",
+        "min": 0.5,
+        "max": 1,
+        "jednotka": "mg/kg"
+      },
+      "davka_dite": {
+        "text": "0.5–1 mg/kg i.v. (max. 100 mg)",
+        "min": 0.5,
+        "max": 1,
+        "jednotka": "mg/kg"
+      },
+      "max_jednotliva_davka": "100 mg",
+      "vychozi_strikacka_ml": 10,
+      "pocet_ampuli_do_strikacky": 2,
+      "nosny_roztok": "FR 1/1 (doředit na 10 mg/ml)",
+      "vysledna_koncentrace_ve_strikacce": "10 mg/ml (2 amp. = 100 mg do 10 ml)",
+      "poznamka": "Koncentrovaná ampule 50 mg/2 ml (25 mg/ml) – doporučeno naředit 2 ampule (100 mg) s 6 ml FR 1/1 do 10 ml -> přehledná koncentrace 10 mg/ml.",
+      "vypocet": {
+        "jednotka_mnozstvi": "mg",
+        "koncentrace_ampule": 25,
+        "objem_ampule_ml": 2,
+        "mnozstvi_v_ampuli": 50,
+        "rozpusteni": null,
+        "redeni": "volitelne",
+        "duvod_neredeni": null,
+        "redidla": [
+          "FR 1/1",
+          "G5%"
+        ],
+        "redidlo_vyhradne": false,
+        "varovani_redidlo": null,
+        "vychozi": {
+          "dospely": {
+            "strikacka_ml": 10,
+            "pocet_ampuli": 2,
+            "redit": true
+          },
+          "dite": {
+            "strikacka_ml": 10,
+            "pocet_ampuli": 1,
+            "redit": true
+          }
+        },
+        "max_dospely": {
+          "hodnota": 100,
+          "jednotka": "mg"
+        },
+        "max_dite": {
+          "hodnota": 100,
+          "jednotka": "mg"
+        },
+        "min_dite": null,
+        "predvolby_dospely": null,
+        "predvolby_dite": null,
+        "infuze": null,
+        "nebulizace": null
+      }
+    },
+    {
+      "id": "etomidat",
+      "lek": "Etomidát (Etomidate-Lipuro)",
+      "skupina": "Etomidát (Etomidate-Lipuro)",
+      "baleni_ampule": "20 mg / 10 ml",
+      "koncentrace_ampule": {
+        "hodnota": 2,
+        "jednotka": "mg/ml"
+      },
+      "typ_podani": "bolus",
+      "cesta_podani": "i.v.",
+      "indikace": "Úvod do celkové anestezie (RSI) u hemodynamicky nestabilních pacientů",
+      "davka_dospely": {
+        "text": "0.2–0.3 mg/kg i.v. (max. 30 mg)",
+        "min": 0.2,
+        "max": 0.3,
+        "jednotka": "mg/kg"
+      },
+      "davka_dite": {
+        "text": "0.2–0.3 mg/kg i.v. (max. 20 mg; od 6 měs.)",
+        "min": 0.2,
+        "max": 0.3,
+        "jednotka": "mg/kg"
+      },
+      "max_jednotliva_davka": "30 mg",
+      "vychozi_strikacka_ml": 20,
+      "pocet_ampuli_do_strikacky": 2,
+      "nosny_roztok": "neředí se (tuková emulze)",
+      "vysledna_koncentrace_ve_strikacce": "2 mg/ml",
+      "poznamka": "Kardiovaskulárně neutrální hypnotikum pro RSI. Tuková emulze – neředí se! U 80 kg pacienta při 0,3 mg/kg = 24 mg = 12 ml (nutné 2 ampule).",
+      "vypocet": {
+        "jednotka_mnozstvi": "mg",
+        "koncentrace_ampule": 2,
+        "objem_ampule_ml": 10,
+        "mnozstvi_v_ampuli": 20,
+        "rozpusteni": null,
+        "redeni": "neredit",
+        "duvod_neredeni": "Tuková emulze – NEŘEDÍ SE!",
+        "redidla": [],
+        "redidlo_vyhradne": false,
+        "varovani_redidlo": null,
+        "vychozi": {
+          "dospely": {
+            "strikacka_ml": 20,
+            "pocet_ampuli": 2,
+            "redit": false
+          },
+          "dite": {
+            "strikacka_ml": 10,
+            "pocet_ampuli": 1,
+            "redit": false
+          }
+        },
+        "max_dospely": {
+          "hodnota": 30,
+          "jednotka": "mg"
+        },
+        "max_dite": {
+          "hodnota": 20,
+          "jednotka": "mg"
+        },
+        "min_dite": null,
+        "predvolby_dospely": null,
+        "predvolby_dite": null,
+        "infuze": null,
+        "nebulizace": null
+      }
+    },
+    {
+      "id": "thiopental",
+      "lek": "Thiopental (Thiopental VUAB)",
+      "skupina": "Thiopental (Thiopental VUAB)",
+      "baleni_ampule": "500 mg prášek (+ 20 ml rozpouštědla)",
+      "koncentrace_ampule": {
+        "hodnota": 25,
+        "jednotka": "mg/ml (po rozpuštění ve 20 ml)"
+      },
+      "typ_podani": "bolus",
+      "cesta_podani": "i.v.",
+      "indikace": "Úvod do celkové anestezie (RSI u stabilních), refrakterní status epilepticus",
+      "davka_dospely": {
+        "text": "3–5 mg/kg i.v. (max. 500 mg)",
+        "min": 3,
+        "max": 5,
+        "jednotka": "mg/kg"
+      },
+      "davka_dite": {
+        "text": "3–5 mg/kg i.v. (max. 500 mg)",
+        "min": 3,
+        "max": 5,
+        "jednotka": "mg/kg"
+      },
+      "max_jednotliva_davka": "500 mg",
+      "vychozi_strikacka_ml": 20,
+      "pocet_ampuli_do_strikacky": 1,
+      "nosny_roztok": "Aqua pro injectione / FR 1/1 (20 ml na rozpuštění)",
+      "vysledna_koncentrace_ve_strikacce": "25 mg/ml (2.5% roztok)",
+      "poznamka": "500 mg prášku rozpustit ve 20 ml Aqua pro inj. nebo FR 1/1 -> 2,5% roztok (25 mg/ml). Způsobuje vazodilataci a pokles TK – nepodávat v šoku! Silně alkalický (paravenózně způsobuje nekrózu).",
+      "vypocet": {
+        "jednotka_mnozstvi": "mg",
+        "koncentrace_ampule": 25,
+        "objem_ampule_ml": 20,
+        "mnozstvi_v_ampuli": 500,
+        "rozpusteni": {
+          "objem_ml": 20,
+          "roztok": "Aqua pro injectione"
+        },
+        "redeni": "neredit",
+        "duvod_neredeni": "Prášek se rozpustí ve 20 ml rozpouštědla na 2,5% roztok (25 mg/ml), dále se neředí.",
+        "redidla": [],
+        "redidlo_vyhradne": false,
+        "varovani_redidlo": null,
+        "vychozi": {
+          "dospely": {
+            "strikacka_ml": 20,
+            "pocet_ampuli": 1,
+            "redit": false
+          },
+          "dite": {
+            "strikacka_ml": 20,
+            "pocet_ampuli": 1,
+            "redit": false
+          }
+        },
+        "max_dospely": {
+          "hodnota": 500,
+          "jednotka": "mg"
+        },
+        "max_dite": {
+          "hodnota": 500,
+          "jednotka": "mg"
+        },
+        "min_dite": null,
+        "predvolby_dospely": null,
+        "predvolby_dite": null,
+        "infuze": null,
+        "nebulizace": null
+      }
+    },
+    {
+      "id": "fentanyl_perfuzor",
+      "lek": "Fentanyl (Fentanyl Kalceks) - perfuzor",
+      "skupina": "Fentanyl (Fentanyl Kalceks)",
+      "baleni_ampule": "100 ug / 2 ml",
+      "koncentrace_ampule": {
+        "hodnota": 50,
+        "jednotka": "ug/ml"
+      },
+      "typ_podani": "perfuzor",
+      "cesta_podani": "i.v. / i.o.",
+      "indikace": "Kontinuální analgosedace u ventilovaného pacienta (po RSI)",
+      "davka_dospely": {
+        "text": "1–3 ug/kg/h i.v.",
+        "min": 1,
+        "max": 3,
+        "jednotka": "ug/kg/h"
+      },
+      "davka_dite": {
+        "text": "1–3 ug/kg/h i.v.",
+        "min": 1,
+        "max": 3,
+        "jednotka": "ug/kg/h"
+      },
+      "max_jednotliva_davka": "neuvedeno (titruje se u ventilovaného pacienta)",
+      "vychozi_strikacka_ml": 50,
+      "pocet_ampuli_do_strikacky": 5,
+      "nosny_roztok": "FR 1/1 (nebo G5%)",
+      "vysledna_koncentrace_ve_strikacce": "10 ug/ml (500 ug v 50 ml)",
+      "poznamka": "5 ampulí (500 ug = 10 ml) + 40 ml FR 1/1 do 50ml stříkačky -> výsledná konc. 10 ug/ml (pro 80 kg při 1,5 ug/kg/h = 120 ug/h = 12 ml/h).",
+      "vypocet": {
+        "jednotka_mnozstvi": "ug",
+        "koncentrace_ampule": 50,
+        "objem_ampule_ml": 2,
+        "mnozstvi_v_ampuli": 100,
+        "rozpusteni": null,
+        "redeni": "redit",
+        "duvod_neredeni": null,
+        "redidla": [
+          "FR 1/1",
+          "G5%"
+        ],
+        "redidlo_vyhradne": false,
+        "varovani_redidlo": null,
+        "vychozi": {
+          "dospely": {
+            "strikacka_ml": 50,
+            "pocet_ampuli": 5,
+            "redit": true
+          },
+          "dite": {
+            "strikacka_ml": 50,
+            "pocet_ampuli": 5,
+            "redit": true
+          }
+        },
+        "max_dospely": null,
+        "max_dite": null,
+        "min_dite": null,
+        "predvolby_dospely": null,
+        "predvolby_dite": null,
+        "infuze": null,
+        "nebulizace": null
+      }
+    },
+    {
+      "id": "midazolam_perfuzor",
+      "lek": "Midazolam (Dormicum) - perfuzor",
+      "skupina": "Midazolam (Dormicum)",
+      "baleni_ampule": "15 mg / 3 ml",
+      "koncentrace_ampule": {
+        "hodnota": 5,
+        "jednotka": "mg/ml"
+      },
+      "typ_podani": "perfuzor",
+      "cesta_podani": "i.v. / i.o.",
+      "indikace": "Kontinuální sedace u ventilovaného pacienta (po RSI)",
+      "davka_dospely": {
+        "text": "0.05–0.2 mg/kg/h i.v.",
+        "min": 0.05,
+        "max": 0.2,
+        "jednotka": "mg/kg/h"
+      },
+      "davka_dite": {
+        "text": "0.05–0.2 mg/kg/h i.v.",
+        "min": 0.05,
+        "max": 0.2,
+        "jednotka": "mg/kg/h"
+      },
+      "max_jednotliva_davka": "neuvedeno (titruje se dle sedace)",
+      "vychozi_strikacka_ml": 50,
+      "pocet_ampuli_do_strikacky": 3,
+      "nosny_roztok": "FR 1/1 (nebo G5%)",
+      "vysledna_koncentrace_ve_strikacce": "0.9 mg/ml (45 mg v 50 ml) nebo 1 mg/ml (50 mg v 50 ml)",
+      "poznamka": "3 ampule po 15 mg (45 mg = 9 ml) + 41 ml FR 1/1 do 50 ml -> 0,9 mg/ml (příp. 10 ampulí po 5 mg = 50 mg do 50 ml -> 1 mg/ml).",
+      "vypocet": {
+        "jednotka_mnozstvi": "mg",
+        "koncentrace_ampule": 5,
+        "objem_ampule_ml": 3,
+        "mnozstvi_v_ampuli": 15,
+        "rozpusteni": null,
+        "redeni": "redit",
+        "duvod_neredeni": null,
+        "redidla": [
+          "FR 1/1",
+          "G5%"
+        ],
+        "redidlo_vyhradne": false,
+        "varovani_redidlo": null,
+        "vychozi": {
+          "dospely": {
+            "strikacka_ml": 50,
+            "pocet_ampuli": 3,
+            "redit": true
+          },
+          "dite": {
+            "strikacka_ml": 50,
+            "pocet_ampuli": 3,
+            "redit": true
+          }
+        },
+        "max_dospely": null,
+        "max_dite": null,
+        "min_dite": null,
+        "predvolby_dospely": null,
+        "predvolby_dite": null,
+        "infuze": null,
+        "nebulizace": null
+      }
+    },
+    {
+      "id": "propofol_perfuzor",
+      "lek": "Propofol 1% MCT/LCT - perfuzor",
+      "skupina": "Propofol 1% MCT/LCT",
+      "baleni_ampule": "200 mg / 20 ml",
+      "koncentrace_ampule": {
+        "hodnota": 10,
+        "jednotka": "mg/ml"
+      },
+      "typ_podani": "perfuzor",
+      "cesta_podani": "i.v.",
+      "indikace": "Kontinuální sedace u ventilovaného dospělého pacienta (po RSI)",
+      "davka_dospely": {
+        "text": "1–4 mg/kg/h i.v. (neředěný 1% roztok = 10 mg/ml)",
+        "min": 1,
+        "max": 4,
+        "jednotka": "mg/kg/h"
+      },
+      "davka_dite": {
+        "text": "KONTRAINDIKOVÁNO ke kontinuální sedaci do 16 let (riziko PRIS)",
+        "min": null,
+        "max": null,
+        "jednotka": null
+      },
+      "max_jednotliva_davka": "4 mg/kg/h",
+      "vychozi_strikacka_ml": 50,
+      "pocet_ampuli_do_strikacky": 2,
+      "nosny_roztok": "neředí se (1% roztok = 10 mg/ml)",
+      "vysledna_koncentrace_ve_strikacce": "10 mg/ml",
+      "poznamka": "Podává se neředěný (10 mg/ml) do 50ml stříkačky (např. z 50ml lahvičky 500 mg/50 ml nebo 2× 20 ml). Kontraindikován ke kontinuální sedaci dětí do 16 let (propofolový infuzní syndrom).",
+      "vypocet": {
+        "jednotka_mnozstvi": "mg",
+        "koncentrace_ampule": 10,
+        "objem_ampule_ml": 20,
+        "mnozstvi_v_ampuli": 200,
+        "rozpusteni": null,
+        "redeni": "neredit",
+        "duvod_neredeni": "Tuková emulze 1% (10 mg/ml) – do perfuzoru se natahuje neředěná.",
+        "redidla": [],
+        "redidlo_vyhradne": false,
+        "varovani_redidlo": null,
+        "vychozi": {
+          "dospely": {
+            "strikacka_ml": 50,
+            "pocet_ampuli": 2,
+            "redit": false
+          },
+          "dite": {
+            "strikacka_ml": 50,
+            "pocet_ampuli": 2,
+            "redit": false
+          }
+        },
+        "max_dospely": {
+          "hodnota": 4,
+          "jednotka": "mg/kg/h"
+        },
+        "max_dite": null,
+        "min_dite": null,
+        "predvolby_dospely": null,
+        "predvolby_dite": null,
+        "infuze": null,
+        "nebulizace": null
+      }
+    },
+    {
+      "id": "tramadol",
+      "lek": "Tramadol (Tramal)",
+      "skupina": "Tramadol (Tramal)",
+      "baleni_ampule": "100 mg / 2 ml",
+      "koncentrace_ampule": {
+        "hodnota": 50,
+        "jednotka": "mg/ml"
+      },
+      "typ_podani": "bolus",
+      "cesta_podani": "i.v. / i.m.",
+      "indikace": "Středně silná až silná akutní bolest",
+      "davka_dospely": {
+        "text": "50–100 mg pomalu i.v. (max. 100 mg jednotlivě, 400 mg/den)",
+        "min": 50,
+        "max": 100,
+        "jednotka": "mg"
+      },
+      "davka_dite": {
+        "text": "1–2 mg/kg pomalu i.v. od 1 roku (max. 100 mg)",
+        "min": 1,
+        "max": 2,
+        "jednotka": "mg/kg"
+      },
+      "max_jednotliva_davka": "100 mg (denní max. 400 mg)",
+      "vychozi_strikacka_ml": 10,
+      "pocet_ampuli_do_strikacky": 1,
+      "nosny_roztok": "FR 1/1 (naředit do 10 ml = 10 mg/ml a podat pomalu)",
+      "vysledna_koncentrace_ve_strikacce": "10 mg/ml (1 amp + 8 ml FR 1/1)",
+      "poznamka": "Podávat velmi pomalu i.v. (po naředění do 10 ml FR 1/1) – rychlé podání vyvolává silnou nauzeu a zvracení (často se kombinuje s metoklopramidem nebo ondansetronem).",
+      "vypocet": {
+        "jednotka_mnozstvi": "mg",
+        "koncentrace_ampule": 50,
+        "objem_ampule_ml": 2,
+        "mnozstvi_v_ampuli": 100,
+        "rozpusteni": null,
+        "redeni": "volitelne",
+        "duvod_neredeni": null,
+        "redidla": [
+          "FR 1/1",
+          "G5%"
+        ],
+        "redidlo_vyhradne": false,
+        "varovani_redidlo": null,
+        "vychozi": {
+          "dospely": {
+            "strikacka_ml": 10,
+            "pocet_ampuli": 1,
+            "redit": true
+          },
+          "dite": {
+            "strikacka_ml": 10,
+            "pocet_ampuli": 1,
+            "redit": true
+          }
+        },
+        "max_dospely": {
+          "hodnota": 100,
+          "jednotka": "mg"
+        },
+        "max_dite": {
+          "hodnota": 100,
+          "jednotka": "mg"
+        },
+        "min_dite": null,
+        "predvolby_dospely": [
+          {
+            "hodnota": 50,
+            "popis": "nižší dávka"
+          },
+          {
+            "hodnota": 100,
+            "popis": "plná jednotlivá dávka"
+          }
+        ],
+        "predvolby_dite": null,
+        "infuze": null,
+        "nebulizace": null
+      }
+    },
+    {
+      "id": "ketorolak",
+      "lek": "Ketorolak (Toradol)",
+      "skupina": "Ketorolak (Toradol)",
+      "baleni_ampule": "30 mg / 1 ml",
+      "koncentrace_ampule": {
+        "hodnota": 30,
+        "jednotka": "mg/ml"
+      },
+      "typ_podani": "bolus",
+      "cesta_podani": "i.v. / i.m.",
+      "indikace": "Akutní středně silná až silná bolest, renální kolika (NSAID)",
+      "davka_dospely": {
+        "text": "30 mg pomalu i.v. (u <50 kg nebo >65 let: 15 mg; max. 30 mg)",
+        "min": 15,
+        "max": 30,
+        "jednotka": "mg"
+      },
+      "davka_dite": {
+        "text": "do 16 let KONTRAINDIKOVÁN",
+        "min": null,
+        "max": null,
+        "jednotka": null
+      },
+      "max_jednotliva_davka": "30 mg (u <50 kg nebo >65 let max. 15 mg)",
+      "vychozi_strikacka_ml": 5,
+      "pocet_ampuli_do_strikacky": 1,
+      "nosny_roztok": "neředí se (nebo doředit FR 1/1 na 5 ml)",
+      "vysledna_koncentrace_ve_strikacce": "30 mg/ml (neředěný) / 6 mg/ml (1 amp + 4 ml FR 1/1)",
+      "poznamka": "Silné nesteroidní antiflogistikum (NSAID) – i.v. podat pomalu během min. 15 s. KI: vředová choroba, krvácení, renální insuficience, těhotenství, věk < 16 let.",
+      "vypocet": {
+        "jednotka_mnozstvi": "mg",
+        "koncentrace_ampule": 30,
+        "objem_ampule_ml": 1,
+        "mnozstvi_v_ampuli": 30,
+        "rozpusteni": null,
+        "redeni": "volitelne",
+        "duvod_neredeni": null,
+        "redidla": [
+          "FR 1/1",
+          "G5%"
+        ],
+        "redidlo_vyhradne": false,
+        "varovani_redidlo": null,
+        "vychozi": {
+          "dospely": {
+            "strikacka_ml": 5,
+            "pocet_ampuli": 1,
+            "redit": false
+          },
+          "dite": {
+            "strikacka_ml": 5,
+            "pocet_ampuli": 1,
+            "redit": false
+          }
+        },
+        "max_dospely": {
+          "hodnota": 30,
+          "jednotka": "mg"
+        },
+        "max_dite": null,
+        "min_dite": null,
+        "predvolby_dospely": [
+          {
+            "hodnota": 30,
+            "popis": "≥ 50 kg",
+            "hmotnost_od": 50
+          },
+          {
+            "hodnota": 15,
+            "popis": "< 50 kg / senior",
+            "hmotnost_do": 50
+          }
+        ],
+        "predvolby_dite": null,
+        "infuze": null,
+        "nebulizace": null
+      }
+    },
+    {
+      "id": "diklofenak",
+      "lek": "Diklofenak (Almiral)",
+      "skupina": "Diklofenak (Almiral)",
+      "baleni_ampule": "75 mg / 3 ml",
+      "koncentrace_ampule": {
+        "hodnota": 25,
+        "jednotka": "mg/ml"
+      },
+      "typ_podani": "infuze",
+      "cesta_podani": "i.v. infuze / hluboko i.m.",
+      "indikace": "Akutní silná bolest pohybového aparátu, renální a biliární kolika",
+      "davka_dospely": {
+        "text": "75 mg i.v. v infuzi 100 ml FR 1/1 během 30 min (nebo hluboko i.m.)",
+        "min": 75,
+        "max": 75,
+        "jednotka": "mg"
+      },
+      "davka_dite": {
+        "text": "v PNP se i.v./i.m. nepodává (KI do 18 let)",
+        "min": null,
+        "max": null,
+        "jednotka": null
+      },
+      "max_jednotliva_davka": "75 mg",
+      "vychozi_strikacka_ml": 100,
+      "pocet_ampuli_do_strikacky": 1,
+      "nosny_roztok": "FR 1/1 (100 ml)",
+      "vysledna_koncentrace_ve_strikacce": "0.75 mg/ml (75 mg ve 100 ml)",
+      "poznamka": "NIKDY nepodávat jako rychlý i.v. bolus! Do žíly výhradně naředěný v 100–250 ml FR 1/1 během 30–60 min, nebo hluboko intragluteálně i.m.",
+      "vypocet": {
+        "jednotka_mnozstvi": "mg",
+        "koncentrace_ampule": 25,
+        "objem_ampule_ml": 3,
+        "mnozstvi_v_ampuli": 75,
+        "rozpusteni": null,
+        "redeni": "redit",
+        "duvod_neredeni": null,
+        "redidla": [
+          "FR 1/1",
+          "G5%"
+        ],
+        "redidlo_vyhradne": false,
+        "varovani_redidlo": null,
+        "vychozi": {
+          "dospely": {
+            "strikacka_ml": 100,
+            "pocet_ampuli": 1,
+            "redit": true
+          },
+          "dite": {
+            "strikacka_ml": 100,
+            "pocet_ampuli": 1,
+            "redit": true
+          }
+        },
+        "max_dospely": {
+          "hodnota": 75,
+          "jednotka": "mg"
+        },
+        "max_dite": null,
+        "min_dite": null,
+        "predvolby_dospely": null,
+        "predvolby_dite": null,
+        "infuze": {
+          "dospely": {
+            "od": 30,
+            "do": 60,
+            "vychozi": 30
+          },
+          "dite": {
+            "od": 30,
+            "do": 60,
+            "vychozi": 30
+          },
+          "kapky_na_ml": 20
+        },
+        "nebulizace": null
+      }
+    },
+    {
+      "id": "butylskopolamin",
+      "lek": "Butylskopolamin (Buscopan)",
+      "skupina": "Butylskopolamin (Buscopan)",
+      "baleni_ampule": "20 mg / 1 ml",
+      "koncentrace_ampule": {
+        "hodnota": 20,
+        "jednotka": "mg/ml"
+      },
+      "typ_podani": "bolus",
+      "cesta_podani": "i.v. / i.m.",
+      "indikace": "Akutní spastické kolikovité bolesti (renální, biliární, GIT kolika)",
+      "davka_dospely": {
+        "text": "20 mg pomalu i.v. / i.m. (max. 20 mg jednotlivě, 100 mg/den)",
+        "min": 20,
+        "max": 20,
+        "jednotka": "mg"
+      },
+      "davka_dite": {
+        "text": "0.3–0.6 mg/kg pomalu i.v. / i.m. od 6 let (max. 20 mg)",
+        "min": 0.3,
+        "max": 0.6,
+        "jednotka": "mg/kg"
+      },
+      "max_jednotliva_davka": "20 mg (denní max. 100 mg)",
+      "vychozi_strikacka_ml": 5,
+      "pocet_ampuli_do_strikacky": 1,
+      "nosny_roztok": "neředí se (nebo doředit FR 1/1 na 5 ml)",
+      "vysledna_koncentrace_ve_strikacce": "20 mg/ml (neředěný) / 4 mg/ml (1 amp + 4 ml FR 1/1)",
+      "poznamka": "Parasympatolytikum (spazmolytikum). Podávat pomalu i.v. (může způsobit tachykardii, sucho v ústech, poruchy akomodace). KI: glaukom s uzavřeným úhlem, myasthenia gravis, tachykardie.",
+      "vypocet": {
+        "jednotka_mnozstvi": "mg",
+        "koncentrace_ampule": 20,
+        "objem_ampule_ml": 1,
+        "mnozstvi_v_ampuli": 20,
+        "rozpusteni": null,
+        "redeni": "volitelne",
+        "duvod_neredeni": null,
+        "redidla": [
+          "FR 1/1",
+          "G5%"
+        ],
+        "redidlo_vyhradne": false,
+        "varovani_redidlo": null,
+        "vychozi": {
+          "dospely": {
+            "strikacka_ml": 5,
+            "pocet_ampuli": 1,
+            "redit": false
+          },
+          "dite": {
+            "strikacka_ml": 5,
+            "pocet_ampuli": 1,
+            "redit": true
+          }
+        },
+        "max_dospely": {
+          "hodnota": 20,
+          "jednotka": "mg"
+        },
+        "max_dite": {
+          "hodnota": 20,
+          "jednotka": "mg"
+        },
+        "min_dite": null,
+        "predvolby_dospely": null,
+        "predvolby_dite": null,
+        "infuze": null,
+        "nebulizace": null
+      }
+    },
+    {
+      "id": "metoklopramid",
+      "lek": "Metoklopramid (Degan)",
+      "skupina": "Metoklopramid (Degan)",
+      "baleni_ampule": "10 mg / 2 ml",
+      "koncentrace_ampule": {
+        "hodnota": 5,
+        "jednotka": "mg/ml"
+      },
+      "typ_podani": "bolus",
+      "cesta_podani": "i.v. / i.m.",
+      "indikace": "Akutní nauzea a zvracení (včetně prevence po opioidech)",
+      "davka_dospely": {
+        "text": "10 mg pomalu i.v. během 1–2 min (max. 10 mg jednotlivě, 30 mg/den)",
+        "min": 10,
+        "max": 10,
+        "jednotka": "mg"
+      },
+      "davka_dite": {
+        "text": "0.1–0.15 mg/kg pomalu i.v. od 1 roku (max. 10 mg)",
+        "min": 0.1,
+        "max": 0.15,
+        "jednotka": "mg/kg"
+      },
+      "max_jednotliva_davka": "10 mg",
+      "vychozi_strikacka_ml": 5,
+      "pocet_ampuli_do_strikacky": 1,
+      "nosny_roztok": "neředí se (u dětí lze doředit FR 1/1 na 1 mg/ml)",
+      "vysledna_koncentrace_ve_strikacce": "5 mg/ml (neředěný) / 1 mg/ml (1 amp + 8 ml FR 1/1)",
+      "poznamka": "Podávat pomalu i.v. (1–2 min). KI u dětí do 1 roku, při mechanickém ileu, feochromocytomu a epilepsii. U mladých pacientů riziko extrapyramidové reakce (dystonie).",
+      "vypocet": {
+        "jednotka_mnozstvi": "mg",
+        "koncentrace_ampule": 5,
+        "objem_ampule_ml": 2,
+        "mnozstvi_v_ampuli": 10,
+        "rozpusteni": null,
+        "redeni": "volitelne",
+        "duvod_neredeni": null,
+        "redidla": [
+          "FR 1/1",
+          "G5%"
+        ],
+        "redidlo_vyhradne": false,
+        "varovani_redidlo": null,
+        "vychozi": {
+          "dospely": {
+            "strikacka_ml": 5,
+            "pocet_ampuli": 1,
+            "redit": false
+          },
+          "dite": {
+            "strikacka_ml": 10,
+            "pocet_ampuli": 1,
+            "redit": true
+          }
+        },
+        "max_dospely": {
+          "hodnota": 10,
+          "jednotka": "mg"
+        },
+        "max_dite": {
+          "hodnota": 10,
+          "jednotka": "mg"
+        },
+        "min_dite": null,
+        "predvolby_dospely": null,
+        "predvolby_dite": null,
+        "infuze": null,
+        "nebulizace": null
+      }
+    },
+    {
+      "id": "promethazin",
+      "lek": "Promethazin (Prothazin)",
+      "skupina": "Promethazin (Prothazin)",
+      "baleni_ampule": "50 mg / 2 ml",
+      "koncentrace_ampule": {
+        "hodnota": 25,
+        "jednotka": "mg/ml"
+      },
+      "typ_podani": "bolus",
+      "cesta_podani": "hluboko i.m. / pomalu i.v. po naředění",
+      "indikace": "Alergické reakce, těžká nauzea/vertigo, doplňková sedace",
+      "davka_dospely": {
+        "text": "25–50 mg hluboko i.m. nebo velmi pomalu i.v. po naředění (max. 50 mg)",
+        "min": 25,
+        "max": 50,
+        "jednotka": "mg"
+      },
+      "davka_dite": {
+        "text": "0.5 mg/kg hluboko i.m. od 2 let (max. 25 mg)",
+        "min": 0.5,
+        "max": 0.5,
+        "jednotka": "mg/kg"
+      },
+      "max_jednotliva_davka": "50 mg (děti 25 mg)",
+      "vychozi_strikacka_ml": 10,
+      "pocet_ampuli_do_strikacky": 1,
+      "nosny_roztok": "FR 1/1 (pro i.v. podání vždy naředit na max. 2.5–5 mg/ml)",
+      "vysledna_koncentrace_ve_strikacce": "5 mg/ml (1 amp + 8 ml FR 1/1) / 25 mg/ml (i.m. neředěný)",
+      "poznamka": "Při i.v. podání VŽDY naředit 1:10 v FR 1/1 a podat velmi pomalu (max. 25 mg/min) – koncentrovaný roztok silně dráždí žilní stěnu! KI do 2 let věku.",
+      "vypocet": {
+        "jednotka_mnozstvi": "mg",
+        "koncentrace_ampule": 25,
+        "objem_ampule_ml": 2,
+        "mnozstvi_v_ampuli": 50,
+        "rozpusteni": null,
+        "redeni": "volitelne",
+        "duvod_neredeni": null,
+        "redidla": [
+          "FR 1/1"
+        ],
+        "redidlo_vyhradne": false,
+        "varovani_redidlo": "Pro i.v. podání vždy naředit v FR 1/1 (neředěný pouze hluboko i.m.).",
+        "vychozi": {
+          "dospely": {
+            "strikacka_ml": 10,
+            "pocet_ampuli": 1,
+            "redit": true
+          },
+          "dite": {
+            "strikacka_ml": 5,
+            "pocet_ampuli": 1,
+            "redit": false
+          }
+        },
+        "max_dospely": {
+          "hodnota": 50,
+          "jednotka": "mg"
+        },
+        "max_dite": {
+          "hodnota": 25,
+          "jednotka": "mg"
+        },
+        "min_dite": null,
+        "predvolby_dospely": [
+          {
+            "hodnota": 25,
+            "popis": "nižší dávka"
+          },
+          {
+            "hodnota": 50,
+            "popis": "plná dávka"
+          }
+        ],
+        "predvolby_dite": null,
+        "infuze": null,
+        "nebulizace": null
+      }
+    },
+    {
+      "id": "tiapridal",
+      "lek": "Tiaprid (Tiapridal)",
+      "skupina": "Tiaprid (Tiapridal)",
+      "baleni_ampule": "100 mg / 2 ml",
+      "koncentrace_ampule": {
+        "hodnota": 50,
+        "jednotka": "mg/ml"
+      },
+      "typ_podani": "bolus",
+      "cesta_podani": "i.v. / i.m.",
+      "indikace": "Akutní psychomotorický neklid, agitovanost, delirium (senioři, abúzus alkoholu)",
+      "davka_dospely": {
+        "text": "100–200 mg pomalu i.v. / i.m. (max. 200 mg jednotlivě)",
+        "min": 100,
+        "max": 200,
+        "jednotka": "mg"
+      },
+      "davka_dite": {
+        "text": "v PNP se standardně nepodává",
+        "min": null,
+        "max": null,
+        "jednotka": null
+      },
+      "max_jednotliva_davka": "200 mg",
+      "vychozi_strikacka_ml": 5,
+      "pocet_ampuli_do_strikacky": 1,
+      "nosny_roztok": "neředí se (nebo doředit FR 1/1 na 5 ml)",
+      "vysledna_koncentrace_ve_strikacce": "50 mg/ml (neředěný) / 20 mg/ml (1 amp + 3 ml FR 1/1)",
+      "poznamka": "Atypické neuroleptikum s minimálním útlumem dechového centra a oběhu – lék volby u agitovaných seniorů a deliria tremens.",
+      "vypocet": {
+        "jednotka_mnozstvi": "mg",
+        "koncentrace_ampule": 50,
+        "objem_ampule_ml": 2,
+        "mnozstvi_v_ampuli": 100,
+        "rozpusteni": null,
+        "redeni": "volitelne",
+        "duvod_neredeni": null,
+        "redidla": [
+          "FR 1/1",
+          "G5%"
+        ],
+        "redidlo_vyhradne": false,
+        "varovani_redidlo": null,
+        "vychozi": {
+          "dospely": {
+            "strikacka_ml": 5,
+            "pocet_ampuli": 1,
+            "redit": false
+          },
+          "dite": {
+            "strikacka_ml": 5,
+            "pocet_ampuli": 1,
+            "redit": false
+          }
+        },
+        "max_dospely": {
+          "hodnota": 200,
+          "jednotka": "mg"
+        },
+        "max_dite": null,
+        "min_dite": null,
+        "predvolby_dospely": [
+          {
+            "hodnota": 100,
+            "popis": "1 ampule (senioři)"
+          },
+          {
+            "hodnota": 200,
+            "popis": "2 ampule (těžký neklid)"
+          }
+        ],
+        "predvolby_dite": null,
+        "infuze": null,
+        "nebulizace": null
+      }
+    },
+    {
+      "id": "haloperidol",
+      "lek": "Haloperidol (Haloperidol-Richter)",
+      "skupina": "Haloperidol (Haloperidol-Richter)",
+      "baleni_ampule": "5 mg / 1 ml",
+      "koncentrace_ampule": {
+        "hodnota": 5,
+        "jednotka": "mg/ml"
+      },
+      "typ_podani": "bolus",
+      "cesta_podani": "i.m. / pomalu i.v.",
+      "indikace": "Těžký akutní psychomotorický neklid, akutní psychóza, neztišitelné zvracení",
+      "davka_dospely": {
+        "text": "2.5–5 mg i.m. / pomalu i.v. (u seniorů 1–2.5 mg; max. 5 mg jednotlivě)",
+        "min": 2.5,
+        "max": 5,
+        "jednotka": "mg"
+      },
+      "davka_dite": {
+        "text": "v PNP se standardně nepodává",
+        "min": null,
+        "max": null,
+        "jednotka": null
+      },
+      "max_jednotliva_davka": "5 mg",
+      "vychozi_strikacka_ml": 5,
+      "pocet_ampuli_do_strikacky": 1,
+      "nosny_roztok": "neředí se (pro i.v. lze doředit FR 1/1 na 5 ml)",
+      "vysledna_koncentrace_ve_strikacce": "5 mg/ml (neředěný) / 1 mg/ml (1 amp + 4 ml FR 1/1)",
+      "poznamka": "Klasické antipsychotikum (butyrofenon). Pozor na prodloužení intervalu QTc (riziko Torsades de pointes) a extrapyramidové příznaky.",
+      "vypocet": {
+        "jednotka_mnozstvi": "mg",
+        "koncentrace_ampule": 5,
+        "objem_ampule_ml": 1,
+        "mnozstvi_v_ampuli": 5,
+        "rozpusteni": null,
+        "redeni": "volitelne",
+        "duvod_neredeni": null,
+        "redidla": [
+          "FR 1/1",
+          "G5%"
+        ],
+        "redidlo_vyhradne": false,
+        "varovani_redidlo": null,
+        "vychozi": {
+          "dospely": {
+            "strikacka_ml": 5,
+            "pocet_ampuli": 1,
+            "redit": false
+          },
+          "dite": {
+            "strikacka_ml": 5,
+            "pocet_ampuli": 1,
+            "redit": false
+          }
+        },
+        "max_dospely": {
+          "hodnota": 5,
+          "jednotka": "mg"
+        },
+        "max_dite": null,
+        "min_dite": null,
+        "predvolby_dospely": [
+          {
+            "hodnota": 2.5,
+            "popis": "nižší / senior"
+          },
+          {
+            "hodnota": 5,
+            "popis": "plná jednotlivá dávka"
+          }
+        ],
+        "predvolby_dite": null,
+        "infuze": null,
+        "nebulizace": null
+      }
+    },
+    {
+      "id": "adrenalin_nebulizace",
+      "lek": "Adrenalin (Epinephrin) - nebulizace",
+      "skupina": "Adrenalin (Epinephrin)",
+      "baleni_ampule": "1 mg / 1 ml",
+      "koncentrace_ampule": {
+        "hodnota": 1,
+        "jednotka": "mg/ml"
+      },
+      "typ_podani": "nebulizace",
+      "cesta_podani": "inhalačně (nebulizátor O2 6–8 l/min)",
+      "indikace": "Akutní subglotická laryngitida, otok horních cest dýchacích",
+      "davka_dospely": {
+        "text": "3–5 mg inhalačně (doplnit FR 1/1 do 5 ml)",
+        "min": 3,
+        "max": 5,
+        "jednotka": "mg"
+      },
+      "davka_dite": {
+        "text": "0.4–0.5 mg/kg inhalačně (max. 5 mg; v praxi 2–5 mg dle tíže)",
+        "min": 0.4,
+        "max": 0.5,
+        "jednotka": "mg/kg"
+      },
+      "max_jednotliva_davka": "5 mg",
+      "vychozi_strikacka_ml": 5,
+      "pocet_ampuli_do_strikacky": 3,
+      "nosny_roztok": "FR 1/1 (doplnit celkový objem v nebulizátoru na 4–5 ml)",
+      "vysledna_koncentrace_ve_strikacce": "0.4–1 mg/ml v nebulizátoru",
+      "poznamka": "Účinek nastupuje do 10–30 min a trvá cca 2 hodiny (nutný transport k observaci pro možný rebound fenomén!). Doplnit FR 1/1 do celkového objemu 4–5 ml.",
+      "vypocet": {
+        "jednotka_mnozstvi": "mg",
+        "koncentrace_ampule": 1,
+        "objem_ampule_ml": 1,
+        "mnozstvi_v_ampuli": 1,
+        "rozpusteni": null,
+        "redeni": "redit",
+        "duvod_neredeni": null,
+        "redidla": [
+          "FR 1/1"
+        ],
+        "redidlo_vyhradne": true,
+        "varovani_redidlo": "K nebulizaci se používá VÝHRADNĚ FR 1/1 (0,9% NaCl), nikdy G5%!",
+        "vychozi": {
+          "dospely": {
+            "strikacka_ml": 5,
+            "pocet_ampuli": 4,
+            "redit": true
+          },
+          "dite": {
+            "strikacka_ml": 5,
+            "pocet_ampuli": 3,
+            "redit": true
+          }
+        },
+        "max_dospely": {
+          "hodnota": 5,
+          "jednotka": "mg"
+        },
+        "max_dite": {
+          "hodnota": 5,
+          "jednotka": "mg"
+        },
+        "min_dite": null,
+        "predvolby_dospely": null,
+        "predvolby_dite": null,
+        "infuze": null,
+        "nebulizace": {
+          "objem_od": 4,
+          "objem_do": 5,
+          "kyslik": "O2 6–8 l/min"
+        }
+      }
+    },
+    {
+      "id": "ipratropium",
+      "lek": "Ipratropium bromid (Atrovent)",
+      "skupina": "Ipratropium bromid (Atrovent)",
+      "baleni_ampule": "0.5 mg / 2 ml",
+      "koncentrace_ampule": {
+        "hodnota": 0.25,
+        "jednotka": "mg/ml"
+      },
+      "typ_podani": "nebulizace",
+      "cesta_podani": "inhalačně (nebulizátor O2 6–8 l/min)",
+      "indikace": "Akutní astmatický záchvat, exacerbace CHOPN (často v kombinaci se salbutamolem)",
+      "davka_dospely": {
+        "text": "0.5 mg (1 amp. = 2 ml) inhalačně",
+        "min": 0.5,
+        "max": 0.5,
+        "jednotka": "mg"
+      },
+      "davka_dite": {
+        "text": "<6 let: 0.25 mg (1 ml); ≥6 let: 0.5 mg (2 ml) inhalačně",
+        "min": 0.25,
+        "max": 0.5,
+        "jednotka": "mg"
+      },
+      "max_jednotliva_davka": "0.5 mg",
+      "vychozi_strikacka_ml": 5,
+      "pocet_ampuli_do_strikacky": 1,
+      "nosny_roztok": "FR 1/1 (doplnit celkový objem v nebulizátoru na 4–5 ml)",
+      "vysledna_koncentrace_ve_strikacce": "0.05–0.1 mg/ml v nebulizátoru",
+      "poznamka": "Anticholinergikum – v nebulizační komůrce lze míchat přímo se salbutamolem (Ventolinem) a doplnit FR 1/1 do 4–5 ml. Dostupné i ampule 0,25 mg/2 ml.",
+      "vypocet": {
+        "jednotka_mnozstvi": "mg",
+        "koncentrace_ampule": 0.25,
+        "objem_ampule_ml": 2,
+        "mnozstvi_v_ampuli": 0.5,
+        "rozpusteni": null,
+        "redeni": "redit",
+        "duvod_neredeni": null,
+        "redidla": [
+          "FR 1/1"
+        ],
+        "redidlo_vyhradne": true,
+        "varovani_redidlo": "K nebulizaci se používá VÝHRADNĚ FR 1/1 (0,9% NaCl), nikdy G5%!",
+        "vychozi": {
+          "dospely": {
+            "strikacka_ml": 5,
+            "pocet_ampuli": 1,
+            "redit": true
+          },
+          "dite": {
+            "strikacka_ml": 5,
+            "pocet_ampuli": 1,
+            "redit": true
+          }
+        },
+        "max_dospely": {
+          "hodnota": 0.5,
+          "jednotka": "mg"
+        },
+        "max_dite": {
+          "hodnota": 0.5,
+          "jednotka": "mg"
+        },
+        "min_dite": null,
+        "predvolby_dospely": null,
+        "predvolby_dite": [
+          {
+            "hodnota": 0.25,
+            "popis": "< 6 let (1 ml)"
+          },
+          {
+            "hodnota": 0.5,
+            "popis": "≥ 6 let (2 ml)"
+          }
+        ],
+        "infuze": null,
+        "nebulizace": {
+          "objem_od": 4,
+          "objem_do": 5,
+          "kyslik": "O2 6–8 l/min"
+        }
+      }
+    },
+    {
+      "id": "dexamethason",
+      "lek": "Dexamethason (Dexamed)",
+      "skupina": "Dexamethason (Dexamed)",
+      "baleni_ampule": "8 mg / 2 ml",
+      "koncentrace_ampule": {
+        "hodnota": 4,
+        "jednotka": "mg/ml"
+      },
+      "typ_podani": "bolus",
+      "cesta_podani": "i.v. / i.m. / p.o.",
+      "indikace": "Akutní subglotická laryngitida, edém mozku, těžké astma/CHOPN, anafylaxe",
+      "davka_dospely": {
+        "text": "8–16 mg pomalu i.v. / i.m. (max. 24 mg)",
+        "min": 8,
+        "max": 16,
+        "jednotka": "mg"
+      },
+      "davka_dite": {
+        "text": "0.15–0.6 mg/kg i.v. / i.m. / p.o. (max. 16 mg; laryngitida 0.15–0.6 mg/kg)",
+        "min": 0.15,
+        "max": 0.6,
+        "jednotka": "mg/kg"
+      },
+      "max_jednotliva_davka": "24 mg (děti 16 mg)",
+      "vychozi_strikacka_ml": 5,
+      "pocet_ampuli_do_strikacky": 1,
+      "nosny_roztok": "neředí se (u malých dětí lze doředit FR 1/1 na 1 mg/ml)",
+      "vysledna_koncentrace_ve_strikacce": "4 mg/ml (neředěný) / 1 mg/ml (1 amp + 6 ml FR 1/1)",
+      "poznamka": "Dlouhodobě působící kortikoid bez mineralokortikoidního účinku (nezadržuje vodu -> vhodný u edému mozku). U laryngitidy lze injekční roztok podat i p.o. na lžičku.",
+      "vypocet": {
+        "jednotka_mnozstvi": "mg",
+        "koncentrace_ampule": 4,
+        "objem_ampule_ml": 2,
+        "mnozstvi_v_ampuli": 8,
+        "rozpusteni": null,
+        "redeni": "volitelne",
+        "duvod_neredeni": null,
+        "redidla": [
+          "FR 1/1",
+          "G5%"
+        ],
+        "redidlo_vyhradne": false,
+        "varovani_redidlo": null,
+        "vychozi": {
+          "dospely": {
+            "strikacka_ml": 5,
+            "pocet_ampuli": 1,
+            "redit": false
+          },
+          "dite": {
+            "strikacka_ml": 10,
+            "pocet_ampuli": 1,
+            "redit": true
+          }
+        },
+        "max_dospely": {
+          "hodnota": 24,
+          "jednotka": "mg"
+        },
+        "max_dite": {
+          "hodnota": 16,
+          "jednotka": "mg"
+        },
+        "min_dite": null,
+        "predvolby_dospely": [
+          {
+            "hodnota": 8,
+            "popis": "1 ampule (standard)"
+          },
+          {
+            "hodnota": 16,
+            "popis": "2 ampule (edém mozku)"
+          }
+        ],
+        "predvolby_dite": [
+          {
+            "hodnota": 0.15,
+            "popis": "mírná laryngitida"
+          },
+          {
+            "hodnota": 0.6,
+            "popis": "těžká laryngitida (max. 16 mg)"
+          }
+        ],
+        "infuze": null,
+        "nebulizace": null
+      }
+    },
+    {
+      "id": "levetiracetam",
+      "lek": "Levetiracetam (Keppra)",
+      "skupina": "Levetiracetam (Keppra)",
+      "baleni_ampule": "500 mg / 5 ml",
+      "koncentrace_ampule": {
+        "hodnota": 100,
+        "jednotka": "mg/ml"
+      },
+      "typ_podani": "infuze",
+      "cesta_podani": "i.v.",
+      "indikace": "Status epilepticus (2. linie po selhání benzodiazepinů)",
+      "davka_dospely": {
+        "text": "40–60 mg/kg i.v. během 10–15 min (max. 4500 mg)",
+        "min": 40,
+        "max": 60,
+        "jednotka": "mg/kg"
+      },
+      "davka_dite": {
+        "text": "40–60 mg/kg i.v. během 10–15 min (max. 3000 mg)",
+        "min": 40,
+        "max": 60,
+        "jednotka": "mg/kg"
+      },
+      "max_jednotliva_davka": "4500 mg (děti 3000 mg)",
+      "vychozi_strikacka_ml": 100,
+      "pocet_ampuli_do_strikacky": 6,
+      "nosny_roztok": "FR 1/1 (100 ml)",
+      "vysledna_koncentrace_ve_strikacce": "30 mg/ml (3000 mg ve 100 ml)",
+      "poznamka": "Antiepileptikum 2. linie u status epilepticus (netlumí dechové centrum ani oběh). Nutno naředit minimálně do 100 ml FR 1/1 nebo G5% a podat během 10–15 min.",
+      "vypocet": {
+        "jednotka_mnozstvi": "mg",
+        "koncentrace_ampule": 100,
+        "objem_ampule_ml": 5,
+        "mnozstvi_v_ampuli": 500,
+        "rozpusteni": null,
+        "redeni": "redit",
+        "duvod_neredeni": null,
+        "redidla": [
+          "FR 1/1",
+          "G5%"
+        ],
+        "redidlo_vyhradne": false,
+        "varovani_redidlo": null,
+        "vychozi": {
+          "dospely": {
+            "strikacka_ml": 100,
+            "pocet_ampuli": 6,
+            "redit": true
+          },
+          "dite": {
+            "strikacka_ml": 100,
+            "pocet_ampuli": 2,
+            "redit": true
+          }
+        },
+        "max_dospely": {
+          "hodnota": 4500,
+          "jednotka": "mg"
+        },
+        "max_dite": {
+          "hodnota": 3000,
+          "jednotka": "mg"
+        },
+        "min_dite": null,
+        "predvolby_dospely": null,
+        "predvolby_dite": null,
+        "infuze": {
+          "dospely": {
+            "od": 10,
+            "do": 15,
+            "vychozi": 15
+          },
+          "dite": {
+            "od": 10,
+            "do": 15,
+            "vychozi": 15
+          },
+          "kapky_na_ml": 20
+        },
+        "nebulizace": null
+      }
+    },
+    {
+      "id": "kyselina_acetylsalicylova",
+      "lek": "Kyselina acetylsalicylová (Kardegic)",
+      "skupina": "Kyselina acetylsalicylová (Kardegic)",
+      "baleni_ampule": "500 mg prášek (+ 5 ml rozpouštědla)",
+      "koncentrace_ampule": {
+        "hodnota": 100,
+        "jednotka": "mg/ml (po rozpuštění v 5 ml)"
+      },
+      "typ_podani": "bolus",
+      "cesta_podani": "i.v.",
+      "indikace": "Akutní koronární syndrom (STEMI / NSTEMI) při nemožnosti p.o. podání",
+      "davka_dospely": {
+        "text": "250–500 mg i.v. (p.o. 150–300 mg; max. 500 mg)",
+        "min": 250,
+        "max": 500,
+        "jednotka": "mg"
+      },
+      "davka_dite": {
+        "text": "KONTRAINDIKOVÁNO do 16 let (riziko Reyova syndromu)",
+        "min": null,
+        "max": null,
+        "jednotka": null
+      },
+      "max_jednotliva_davka": "500 mg",
+      "vychozi_strikacka_ml": 5,
+      "pocet_ampuli_do_strikacky": 1,
+      "nosny_roztok": "Aqua pro injectione (5 ml na rozpuštění)",
+      "vysledna_koncentrace_ve_strikacce": "100 mg/ml",
+      "poznamka": "Antiagregans (inhibitor COX-1) u AKS. Prášek 500 mg rozpustit v přiložených 5 ml Aqua pro injectione (100 mg/ml) a podat pomalu i.v. KI: aktivní krvácení, vředová choroba, alergie na salicyláty.",
+      "vypocet": {
+        "jednotka_mnozstvi": "mg",
+        "koncentrace_ampule": 100,
+        "objem_ampule_ml": 5,
+        "mnozstvi_v_ampuli": 500,
+        "rozpusteni": {
+          "objem_ml": 5,
+          "roztok": "Aqua pro injectione"
+        },
+        "redeni": "neredit",
+        "duvod_neredeni": "Prášek se rozpustí v 5 ml přiloženého rozpouštědla (100 mg/ml), dále se neředí.",
+        "redidla": [],
+        "redidlo_vyhradne": false,
+        "varovani_redidlo": null,
+        "vychozi": {
+          "dospely": {
+            "strikacka_ml": 5,
+            "pocet_ampuli": 1,
+            "redit": false
+          },
+          "dite": {
+            "strikacka_ml": 5,
+            "pocet_ampuli": 1,
+            "redit": false
+          }
+        },
+        "max_dospely": {
+          "hodnota": 500,
+          "jednotka": "mg"
+        },
+        "max_dite": null,
+        "min_dite": null,
+        "predvolby_dospely": [
+          {
+            "hodnota": 250,
+            "popis": "2,5 ml (standard i.v.)"
+          },
+          {
+            "hodnota": 500,
+            "popis": "celá ampule (5 ml)"
+          }
+        ],
+        "predvolby_dite": null,
+        "infuze": null,
+        "nebulizace": null
+      }
+    },
+    {
+      "id": "heparin",
+      "lek": "Heparin (Heparin Léčiva)",
+      "skupina": "Heparin (Heparin Léčiva)",
+      "baleni_ampule": "25000 IU / 5 ml",
+      "koncentrace_ampule": {
+        "hodnota": 5000,
+        "jednotka": "IU/ml"
+      },
+      "typ_podani": "bolus",
+      "cesta_podani": "i.v.",
+      "indikace": "Akutní koronární syndrom (STEMI), plicní embolie, akutní tepenný uzávěr",
+      "davka_dospely": {
+        "text": "5000 IU i.v. (nebo 70–100 IU/kg, max. 10000 IU)",
+        "min": 5000,
+        "max": 5000,
+        "jednotka": "IU"
+      },
+      "davka_dite": {
+        "text": "50–75 IU/kg i.v. (max. 5000 IU)",
+        "min": 50,
+        "max": 75,
+        "jednotka": "IU/kg"
+      },
+      "max_jednotliva_davka": "10000 IU (u STEMI v PNP obvykle 5000 IU = 1 ml)",
+      "vychozi_strikacka_ml": 2,
+      "pocet_ampuli_do_strikacky": 1,
+      "nosny_roztok": "neředí se (5000 IU/ml -> 5000 IU = 1 ml)",
+      "vysledna_koncentrace_ve_strikacce": "5000 IU/ml",
+      "poznamka": "POZOR NA VYSOKOU KONCENTRACI (5 000 IU/ml)! Dávka 5 000 IU odpovídá pouze 1 ml z 5ml lahvičky (celá lahvička obsahuje 25 000 IU). KI: krvácení, iktus, trauma, HIT.",
+      "vypocet": {
+        "jednotka_mnozstvi": "IU",
+        "koncentrace_ampule": 5000,
+        "objem_ampule_ml": 5,
+        "mnozstvi_v_ampuli": 25000,
+        "rozpusteni": null,
+        "redeni": "neredit",
+        "duvod_neredeni": "Neředí se – pozor na vysokou koncentraci 5 000 IU/ml (5 000 IU = 1 ml)!",
+        "redidla": [],
+        "redidlo_vyhradne": false,
+        "varovani_redidlo": null,
+        "vychozi": {
+          "dospely": {
+            "strikacka_ml": 2,
+            "pocet_ampuli": 1,
+            "redit": false
+          },
+          "dite": {
+            "strikacka_ml": 2,
+            "pocet_ampuli": 1,
+            "redit": false
+          }
+        },
+        "max_dospely": {
+          "hodnota": 10000,
+          "jednotka": "IU"
+        },
+        "max_dite": {
+          "hodnota": 5000,
+          "jednotka": "IU"
+        },
+        "min_dite": null,
+        "predvolby_dospely": [
+          {
+            "hodnota": 5000,
+            "jednotka": "IU",
+            "popis": "STEMI (paušálně 1 ml)"
+          },
+          {
+            "hodnota": 70,
+            "jednotka": "IU/kg",
+            "popis": "70 IU/kg (PE / AKS)"
+          }
+        ],
+        "predvolby_dite": null,
+        "infuze": null,
+        "nebulizace": null
+      }
+    },
+    {
+      "id": "enoxaparin",
+      "lek": "Enoxaparin (Clexane)",
+      "skupina": "Enoxaparin (Clexane)",
+      "baleni_ampule": "60 mg / 0.6 ml",
+      "koncentrace_ampule": {
+        "hodnota": 100,
+        "jednotka": "mg/ml"
+      },
+      "typ_podani": "bolus",
+      "cesta_podani": "i.v. bolus (STEMI) / s.c.",
+      "indikace": "Akutní koronární syndrom (STEMI / NSTEMI), plicní embolie",
+      "davka_dospely": {
+        "text": "30 mg (0.3 ml) i.v. bolus (STEMI <75 let) nebo 1 mg/kg s.c. (max. 100 mg)",
+        "min": 30,
+        "max": 30,
+        "jednotka": "mg"
+      },
+      "davka_dite": {
+        "text": "v PNP se standardně nepodává",
+        "min": null,
+        "max": null,
+        "jednotka": null
+      },
+      "max_jednotliva_davka": "100 mg s.c. (i.v. bolus u STEMI 30 mg)",
+      "vychozi_strikacka_ml": 1,
+      "pocet_ampuli_do_strikacky": 1,
+      "nosny_roztok": "neředí se (předplněná stříkačka 100 mg/ml)",
+      "vysledna_koncentrace_ve_strikacce": "100 mg/ml",
+      "poznamka": "Nízkomolekulární heparin (LMWH). Koncentrace 100 mg/ml (0,1 ml = 10 mg; 0,3 ml = 30 mg). U pacientů ≥ 75 let se při STEMI úvodní i.v. bolus nepodává (pouze 0,75 mg/kg s.c.).",
+      "vypocet": {
+        "jednotka_mnozstvi": "mg",
+        "koncentrace_ampule": 100,
+        "objem_ampule_ml": 0.6,
+        "mnozstvi_v_ampuli": 60,
+        "rozpusteni": null,
+        "redeni": "neredit",
+        "duvod_neredeni": "Předplněná stříkačka 100 mg/ml – podává se neředěná.",
+        "redidla": [],
+        "redidlo_vyhradne": false,
+        "varovani_redidlo": null,
+        "vychozi": {
+          "dospely": {
+            "strikacka_ml": 1,
+            "pocet_ampuli": 1,
+            "redit": false
+          },
+          "dite": {
+            "strikacka_ml": 1,
+            "pocet_ampuli": 1,
+            "redit": false
+          }
+        },
+        "max_dospely": {
+          "hodnota": 100,
+          "jednotka": "mg"
+        },
+        "max_dite": null,
+        "min_dite": null,
+        "predvolby_dospely": [
+          {
+            "hodnota": 30,
+            "jednotka": "mg",
+            "popis": "STEMI i.v. bolus (0,3 ml)"
+          },
+          {
+            "hodnota": 1,
+            "jednotka": "mg/kg",
+            "popis": "1 mg/kg s.c. (NSTEMI / PE)"
+          }
+        ],
+        "predvolby_dite": null,
+        "infuze": null,
+        "nebulizace": null
+      }
+    },
+    {
+      "id": "oxytocin",
+      "lek": "Oxytocin (Oxytocin Ferring)",
+      "skupina": "Oxytocin (Oxytocin Ferring)",
+      "baleni_ampule": "5 IU / 1 ml",
+      "koncentrace_ampule": {
+        "hodnota": 5,
+        "jednotka": "IU/ml"
+      },
+      "typ_podani": "bolus",
+      "cesta_podani": "pomalu i.v. / i.m.",
+      "indikace": "Poporodní krvácení (PPH), hypotonie/atonie dělohy po porodu plodu",
+      "davka_dospely": {
+        "text": "5 IU (1 amp.) pomalu i.v. (během 1–2 min) nebo 10 IU i.m.",
+        "min": 5,
+        "max": 10,
+        "jednotka": "IU"
+      },
+      "davka_dite": {
+        "text": "neaplikuje se",
+        "min": null,
+        "max": null,
+        "jednotka": null
+      },
+      "max_jednotliva_davka": "5 IU i.v. bolus (10 IU i.m.)",
+      "vychozi_strikacka_ml": 5,
+      "pocet_ampuli_do_strikacky": 1,
+      "nosny_roztok": "neředí se (nebo doředit FR 1/1 na 5 ml pro pomalý i.v. bolus)",
+      "vysledna_koncentrace_ve_strikacce": "5 IU/ml (neředěný) / 1 IU/ml (1 amp + 4 ml FR 1/1)",
+      "poznamka": "Podat až PO porodu plodu (a vyloučení dalšího plodu u vícečetného těhotenství)! Rychlý i.v. bolus může způsobit těžkou hypotenzi a tachykardii.",
+      "vypocet": {
+        "jednotka_mnozstvi": "IU",
+        "koncentrace_ampule": 5,
+        "objem_ampule_ml": 1,
+        "mnozstvi_v_ampuli": 5,
+        "rozpusteni": null,
+        "redeni": "volitelne",
+        "duvod_neredeni": null,
+        "redidla": [
+          "FR 1/1",
+          "G5%"
+        ],
+        "redidlo_vyhradne": false,
+        "varovani_redidlo": null,
+        "vychozi": {
+          "dospely": {
+            "strikacka_ml": 5,
+            "pocet_ampuli": 1,
+            "redit": false
+          },
+          "dite": {
+            "strikacka_ml": 5,
+            "pocet_ampuli": 1,
+            "redit": false
+          }
+        },
+        "max_dospely": {
+          "hodnota": 10,
+          "jednotka": "IU"
+        },
+        "max_dite": null,
+        "min_dite": null,
+        "predvolby_dospely": [
+          {
+            "hodnota": 5,
+            "popis": "pomalu i.v. (1 amp.)"
+          },
+          {
+            "hodnota": 10,
+            "popis": "i.m. po porodu (2 amp.)"
+          }
+        ],
+        "predvolby_dite": null,
+        "infuze": null,
+        "nebulizace": null
+      }
+    },
+    {
+      "id": "atropin_intoxikace",
+      "lek": "Atropin (Atropin Biotika) - intoxikace",
+      "skupina": "Atropin (Atropin Biotika)",
+      "baleni_ampule": "0.5 mg / 1 ml",
+      "koncentrace_ampule": {
+        "hodnota": 0.5,
+        "jednotka": "mg/ml"
+      },
+      "typ_podani": "bolus",
+      "cesta_podani": "i.v. / i.o.",
+      "indikace": "Intoxikace organofosfáty / karbamáty (cholinergní syndrom)",
+      "davka_dospely": {
+        "text": "1–2 mg i.v. (zdvojnásobovat po 5 min do vysušení bronchosekrece)",
+        "min": 1,
+        "max": 2,
+        "jednotka": "mg"
+      },
+      "davka_dite": {
+        "text": "0.05 mg/kg i.v. (max. 2 mg jednotlivě; opakovat po 5 min)",
+        "min": 0.05,
+        "max": 0.05,
+        "jednotka": "mg/kg"
+      },
+      "max_jednotliva_davka": "2 mg úvodně (celková dávka u těžké otravy až desítky mg)",
+      "vychozi_strikacka_ml": 5,
+      "pocet_ampuli_do_strikacky": 4,
+      "nosny_roztok": "neředí se",
+      "vysledna_koncentrace_ve_strikacce": "0.5 mg/ml",
+      "poznamka": "Při otravě organofosfáty (insekticidy) jsou dávky násobně vyšší než při bradykardii! Cílem je vysušení sekretů v dýchacích cestách (ne mydriáza).",
+      "vypocet": {
+        "jednotka_mnozstvi": "mg",
+        "koncentrace_ampule": 0.5,
+        "objem_ampule_ml": 1,
+        "mnozstvi_v_ampuli": 0.5,
+        "rozpusteni": null,
+        "redeni": "neredit",
+        "duvod_neredeni": "Neředí se (při vysokých dávkách by ředění zbytečně zvětšovalo objem).",
+        "redidla": [],
+        "redidlo_vyhradne": false,
+        "varovani_redidlo": null,
+        "vychozi": {
+          "dospely": {
+            "strikacka_ml": 5,
+            "pocet_ampuli": 4,
+            "redit": false
+          },
+          "dite": {
+            "strikacka_ml": 5,
+            "pocet_ampuli": 2,
+            "redit": false
+          }
+        },
+        "max_dospely": {
+          "hodnota": 2,
+          "jednotka": "mg"
+        },
+        "max_dite": {
+          "hodnota": 2,
+          "jednotka": "mg"
+        },
+        "min_dite": null,
+        "predvolby_dospely": [
+          {
+            "hodnota": 1,
+            "popis": "1. dávka (2 amp.)"
+          },
+          {
+            "hodnota": 2,
+            "popis": "zvýšená dávka (4 amp.)"
+          }
+        ],
+        "predvolby_dite": null,
+        "infuze": null,
+        "nebulizace": null
+      }
+    },
+    {
+      "id": "hydroxokobalamin",
+      "lek": "Hydroxokobalamin (Cyanokit)",
+      "skupina": "Hydroxokobalamin (Cyanokit)",
+      "baleni_ampule": "2500 mg prášek (+ 100 ml rozpouštědla)",
+      "koncentrace_ampule": {
+        "hodnota": 25,
+        "jednotka": "mg/ml (po rozpuštění ve 100 ml)"
+      },
+      "typ_podani": "infuze",
+      "cesta_podani": "i.v. / i.o.",
+      "indikace": "Akutní otrava kyanidy / inhalační trauma při požáru v uzavřeném prostoru",
+      "davka_dospely": {
+        "text": "5000 mg (5 g = 2 lahvičky) i.v. během 15 min",
+        "min": 5000,
+        "max": 5000,
+        "jednotka": "mg"
+      },
+      "davka_dite": {
+        "text": "70 mg/kg i.v. během 15 min (max. 5000 mg)",
+        "min": 70,
+        "max": 70,
+        "jednotka": "mg/kg"
+      },
+      "max_jednotliva_davka": "5000 mg (5 g)",
+      "vychozi_strikacka_ml": 200,
+      "pocet_ampuli_do_strikacky": 2,
+      "nosny_roztok": "FR 1/1 (100 ml do každé 2.5g lahvičky -> 25 mg/ml)",
+      "vysledna_koncentrace_ve_strikacce": "25 mg/ml (5000 mg ve 200 ml)",
+      "poznamka": "Každou 2,5g lahvičku rozpustit ve 100 ml FR 1/1 (neprotřepávat, pouze krouživě otáčet 60 s) -> 25 mg/ml. Způsobuje přechodné červené zbarvení kůže a moči (neškodné).",
+      "vypocet": {
+        "jednotka_mnozstvi": "mg",
+        "koncentrace_ampule": 25,
+        "objem_ampule_ml": 100,
+        "mnozstvi_v_ampuli": 2500,
+        "rozpusteni": {
+          "objem_ml": 100,
+          "roztok": "FR 1/1"
+        },
+        "redeni": "neredit",
+        "duvod_neredeni": "Po rozpuštění každé lahvičky ve 100 ml FR 1/1 (25 mg/ml) se podává přímo infuzí.",
+        "redidla": [],
+        "redidlo_vyhradne": false,
+        "varovani_redidlo": null,
+        "vychozi": {
+          "dospely": {
+            "strikacka_ml": 200,
+            "pocet_ampuli": 2,
+            "redit": false
+          },
+          "dite": {
+            "strikacka_ml": 100,
+            "pocet_ampuli": 1,
+            "redit": false
+          }
+        },
+        "max_dospely": {
+          "hodnota": 5000,
+          "jednotka": "mg"
+        },
+        "max_dite": {
+          "hodnota": 5000,
+          "jednotka": "mg"
+        },
+        "min_dite": null,
+        "predvolby_dospely": null,
+        "predvolby_dite": null,
+        "infuze": {
+          "dospely": {
+            "od": 15,
+            "do": 15,
+            "vychozi": 15
+          },
+          "dite": {
+            "od": 15,
+            "do": 15,
+            "vychozi": 15
+          },
+          "kapky_na_ml": 20
+        },
+        "nebulizace": null
+      }
+    },
+    {
+      "id": "kalium_chloratum",
+      "lek": "Kalium chloratum 7.45%",
+      "skupina": "Kalium chloratum 7.45%",
+      "baleni_ampule": "10 mmol / 10 ml",
+      "koncentrace_ampule": {
+        "hodnota": 1,
+        "jednotka": "mmol/ml"
+      },
+      "typ_podani": "infuze",
+      "cesta_podani": "i.v. infuze (NIKDY bolus!)",
+      "indikace": "Těžká hypokalémie s arytmiemi (výhradně ředěno v infuzi!)",
+      "davka_dospely": {
+        "text": "10–20 mmol ve 250 ml FR 1/1 během 60 min (max. rychlost 20 mmol/h)",
+        "min": 10,
+        "max": 20,
+        "jednotka": "mmol"
+      },
+      "davka_dite": {
+        "text": "0.2–0.5 mmol/kg v infuzi během 60 min (max. 20 mmol)",
+        "min": 0.2,
+        "max": 0.5,
+        "jednotka": "mmol/kg"
+      },
+      "max_jednotliva_davka": "20 mmol (max. rychlost 20 mmol/h, max. konc. v periferii 40 mmol/l)",
+      "vychozi_strikacka_ml": 250,
+      "pocet_ampuli_do_strikacky": 1,
+      "nosny_roztok": "FR 1/1 (250–500 ml)",
+      "vysledna_koncentrace_ve_strikacce": "0.04 mmol/ml (10 mmol ve 250 ml)",
+      "poznamka": "NIKDY NEPODÁVAT NEŘEDĚNÝ BOLUS (okamžitá zástava srdce ve fibrilaci komor/asystolii)! Vždy důkladně promíchat v infuzi FR 1/1 (G5% může dále snížit kalémii vyplavením inzulinu).",
+      "vypocet": {
+        "jednotka_mnozstvi": "mmol",
+        "koncentrace_ampule": 1,
+        "objem_ampule_ml": 10,
+        "mnozstvi_v_ampuli": 10,
+        "rozpusteni": null,
+        "redeni": "redit",
+        "duvod_neredeni": null,
+        "redidla": [
+          "FR 1/1"
+        ],
+        "redidlo_vyhradne": true,
+        "varovani_redidlo": "NIKDY nepodávat neředěné i.v.! Ředit VÝHRADNĚ do FR 1/1 (G5% snižuje kalémii).",
+        "vychozi": {
+          "dospely": {
+            "strikacka_ml": 250,
+            "pocet_ampuli": 1,
+            "redit": true
+          },
+          "dite": {
+            "strikacka_ml": 250,
+            "pocet_ampuli": 1,
+            "redit": true
+          }
+        },
+        "max_dospely": {
+          "hodnota": 20,
+          "jednotka": "mmol"
+        },
+        "max_dite": {
+          "hodnota": 20,
+          "jednotka": "mmol"
+        },
+        "min_dite": null,
+        "predvolby_dospely": [
+          {
+            "hodnota": 10,
+            "popis": "1 ampule (10 mmol / h)"
+          },
+          {
+            "hodnota": 20,
+            "popis": "2 ampule (max. 20 mmol / h)"
+          }
+        ],
+        "predvolby_dite": null,
+        "infuze": {
+          "dospely": {
+            "od": 60,
+            "do": 120,
+            "vychozi": 60
+          },
+          "dite": {
+            "od": 60,
+            "do": 120,
+            "vychozi": 60
+          },
+          "kapky_na_ml": 20
+        },
+        "nebulizace": null
+      }
+    },
+    {
+      "id": "glukagon",
+      "lek": "Glukagon (GlucaGen HypoKit)",
+      "skupina": "Glukagon (GlucaGen HypoKit)",
+      "baleni_ampule": "1 mg prášek (+ 1 ml rozpouštědla)",
+      "koncentrace_ampule": {
+        "hodnota": 1,
+        "jednotka": "mg/ml (po rozpuštění v 1 ml)"
+      },
+      "typ_podani": "bolus",
+      "cesta_podani": "i.m. / s.c. / i.v.",
+      "indikace": "Těžká hypoglykémie bez zajištěného i.v. vstupu (při zachovaných zásobách glykogenu)",
+      "davka_dospely": {
+        "text": "1 mg i.m. / s.c. / i.v. (celá lahvička = 1 ml)",
+        "min": 1,
+        "max": 1,
+        "jednotka": "mg"
+      },
+      "davka_dite": {
+        "text": "<25 kg (nebo <6–8 let): 0.5 mg; ≥25 kg: 1 mg i.m. / s.c.",
+        "min": 0.5,
+        "max": 1,
+        "jednotka": "mg"
+      },
+      "max_jednotliva_davka": "1 mg",
+      "vychozi_strikacka_ml": 2,
+      "pocet_ampuli_do_strikacky": 1,
+      "nosny_roztok": "Aqua pro injectione (1 ml v předplněné stříkačce HypoKitu)",
+      "vysledna_koncentrace_ve_strikacce": "1 mg/ml",
+      "poznamka": "Nefunguje při vyčerpaných jaterních zásobách glykogenu (chronický alkoholismus, dlouhé hladovění, novorozenci)! Po probuzení nutné podat sacharidy p.o.",
+      "vypocet": {
+        "jednotka_mnozstvi": "mg",
+        "koncentrace_ampule": 1,
+        "objem_ampule_ml": 1,
+        "mnozstvi_v_ampuli": 1,
+        "rozpusteni": {
+          "objem_ml": 1,
+          "roztok": "Aqua pro injectione"
+        },
+        "redeni": "neredit",
+        "duvod_neredeni": "Prášek se rozpustí v 1 ml přiloženého rozpouštědla (1 mg/ml), dále se neředí.",
+        "redidla": [],
+        "redidlo_vyhradne": false,
+        "varovani_redidlo": null,
+        "vychozi": {
+          "dospely": {
+            "strikacka_ml": 2,
+            "pocet_ampuli": 1,
+            "redit": false
+          },
+          "dite": {
+            "strikacka_ml": 2,
+            "pocet_ampuli": 1,
+            "redit": false
+          }
+        },
+        "max_dospely": {
+          "hodnota": 1,
+          "jednotka": "mg"
+        },
+        "max_dite": {
+          "hodnota": 1,
+          "jednotka": "mg"
+        },
+        "min_dite": null,
+        "predvolby_dospely": null,
+        "predvolby_dite": [
+          {
+            "hodnota": 0.5,
+            "jednotka": "mg",
+            "popis": "< 25 kg (0,5 ml)",
+            "hmotnost_do": 25
+          },
+          {
+            "hodnota": 1,
+            "jednotka": "mg",
+            "popis": "≥ 25 kg (1 ml)",
+            "hmotnost_od": 25
+          }
+        ],
+        "infuze": null,
+        "nebulizace": null
+      }
+    },
+    {
+      "id": "diazepam_rektalni",
+      "lek": "Diazepam (Diazepam Desitin) - rektální tuba",
+      "skupina": "Diazepam (Apaurin)",
+      "baleni_ampule": "5 mg / 2.5 ml",
+      "koncentrace_ampule": {
+        "hodnota": 2,
+        "jednotka": "mg/ml"
+      },
+      "typ_podani": "bolus",
+      "cesta_podani": "p.r. (rektálně)",
+      "indikace": "Febrilní křeče a akutní křečové stavy u dětí bez zajištěného i.v. vstupu",
+      "davka_dospely": {
+        "text": "10–20 mg p.r. (rektální tuba 10 mg/2.5 ml)",
+        "min": 10,
+        "max": 20,
+        "jednotka": "mg"
+      },
+      "davka_dite": {
+        "text": "0.3–0.5 mg/kg p.r. (<15 kg: 5 mg tuba; ≥15 kg: 10 mg tuba; max. 10 mg)",
+        "min": 5,
+        "max": 10,
+        "jednotka": "mg"
+      },
+      "max_jednotliva_davka": "20 mg (děti 10 mg)",
+      "vychozi_strikacka_ml": 5,
+      "pocet_ampuli_do_strikacky": 2,
+      "nosny_roztok": "neředí se (hotový rektální roztok v tubě)",
+      "vysledna_koncentrace_ve_strikacce": "2 mg/ml (tuba 5 mg/2.5 ml nebo 10 mg/2.5 ml)",
+      "poznamka": "Po aplikaci do rekta držet hýždě stisknuté 1–2 minuty, aby roztok nevytekl. U kojenců do 6 měsíců se v PNP nedoporučuje.",
+      "vypocet": {
+        "jednotka_mnozstvi": "mg",
+        "koncentrace_ampule": 2,
+        "objem_ampule_ml": 2.5,
+        "mnozstvi_v_ampuli": 5,
+        "rozpusteni": null,
+        "redeni": "neredit",
+        "duvod_neredeni": "Hotový rektální roztok v tubě – neředí se.",
+        "redidla": [],
+        "redidlo_vyhradne": false,
+        "varovani_redidlo": null,
+        "vychozi": {
+          "dospely": {
+            "strikacka_ml": 5,
+            "pocet_ampuli": 2,
+            "redit": false
+          },
+          "dite": {
+            "strikacka_ml": 5,
+            "pocet_ampuli": 2,
+            "redit": false
+          }
+        },
+        "max_dospely": {
+          "hodnota": 20,
+          "jednotka": "mg"
+        },
+        "max_dite": {
+          "hodnota": 10,
+          "jednotka": "mg"
+        },
+        "min_dite": null,
+        "predvolby_dospely": [
+          {
+            "hodnota": 10,
+            "popis": "10 mg p.r."
+          },
+          {
+            "hodnota": 20,
+            "popis": "20 mg p.r."
+          }
+        ],
+        "predvolby_dite": [
+          {
+            "hodnota": 5,
+            "jednotka": "mg",
+            "popis": "< 15 kg (tuba 5 mg)",
+            "hmotnost_do": 15
+          },
+          {
+            "hodnota": 10,
+            "jednotka": "mg",
+            "popis": "≥ 15 kg (tuba 10 mg)",
+            "hmotnost_od": 15
+          }
+        ],
+        "infuze": null,
+        "nebulizace": null
+      }
     }
   ]
 }
